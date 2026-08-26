@@ -37,7 +37,12 @@ V2_GATE_DIR = ROOT / "models" / "my_tourxlm_r_gate_path_ab_native_malay_v2_seed4
 ROUND10_REPORT = ROOT / "results" / "round10_v2_eval_20260807" / "round10_v2_external_eval_report.json"
 V2_RESULT_ROOT = ROOT / "results" / "path_ab_native_malay_v2_20260807"
 OUT_DIR = ROOT / "software_testing" / "v2_deployment_readiness_20260807"
-ROUND11_SOFTWARE_TEST_RESULT = ROOT / "software_testing" / "round11_demo_test_results.json"
+FINAL_SOFTWARE_TEST_RESULT = (
+    ROOT
+    / "software_testing"
+    / "v2_final_integration_20260809_final"
+    / "v2_final_integration_results.json"
+)
 
 
 class TopicClassifier(nn.Module):
@@ -124,8 +129,8 @@ def artifact_checks() -> list[dict[str, object]]:
 
     app_text = APP_PATH.read_text(encoding="utf-8") if APP_PATH.exists() else ""
     source_checks = {
-        "default Round 11 topic path preserved": "round11_multilabel_my_tourxlm_r_ml_seed42" in app_text,
-        "default Round 11 gate path preserved": "round11_no_complaint_gate_my_tourxlm_r_seed42" in app_text,
+        "default v2 topic path active": "my_tourxlm_r_ml_path_ab_native_malay_v2_seed42" in app_text,
+        "default v2 gate path active": "my_tourxlm_r_gate_path_ab_native_malay_v2_seed42" in app_text,
         "topic environment override available": "THESIS_TOPIC_MODEL_DIR" in app_text,
         "gate environment override available": "THESIS_GATE_MODEL_DIR" in app_text,
     }
@@ -379,7 +384,7 @@ def read_evidence() -> dict[str, object]:
         "path_b_two_stage": load_json(
             V2_RESULT_ROOT / "v2_augmented_path_b_two_stage_seed42" / "path_b_two_stage_metrics.json"
         ),
-        "round11_software_tests": load_json(ROUND11_SOFTWARE_TEST_RESULT),
+        "final_software_tests": load_json(FINAL_SOFTWARE_TEST_RESULT),
     }
 
 
@@ -405,12 +410,13 @@ def write_outputs(
     }
     all_structure_pass = all(bool(row["structure_pass"]) for row in round11_rows + v2_rows)
     artifact_pass = all(bool(item["passed"]) for item in checks)
-    legacy_tests = evidence["round11_software_tests"]
-    legacy_test_pass = int(legacy_tests["failed"]) == 0
+    final_tests = evidence["final_software_tests"]
+    final_test_summary = final_tests.get("summary", final_tests)
+    final_test_pass = int(final_test_summary["failed"]) == 0
     technical_ready = (
         artifact_pass
         and all_structure_pass
-        and legacy_test_pass
+        and final_test_pass
         and bool(streamlit_result.get("http_200"))
     )
 
@@ -418,20 +424,23 @@ def write_outputs(
     round10_boot = round10["round9_vs_v2_topic_sample_bootstrap"]["metrics"]
     macro_delta = float(round10_boot["macro_f1"]["point_delta"])
     macro_ci = [float(round10_boot["macro_f1"]["ci_low"]), float(round10_boot["macro_f1"]["ci_high"])]
-    automatic_switch = False
     decision = {
         "technically_loadable": technical_ready,
-        "automatic_switch_approved": automatic_switch,
-        "current_demo_remains": "Round 11",
+        "deployment_switch_status": "completed after explicit supervisor approval and final integration testing",
+        "current_demo": "Complete v2 gate and v2 topic pipeline",
         "reason": (
-            "The v2 checkpoints are technically loadable, but the v2 topic model significantly reduces Round 10 "
-            "external macro-F1. Keep Round 11 live and treat v2 as an experimental deployment candidate."
+            "The complete v2 pipeline is the final deployment because it is aligned with the final controlled model, "
+            "passes integration testing, and improves relevant mixed-stream and native Malay operational evidence. "
+            "The Round 10 external macro-F1 limitation remains disclosed and does not support universal superiority."
         ),
         "round10_macro_f1_delta_v2_minus_round9": macro_delta,
         "round10_macro_f1_ci": macro_ci,
     }
     payload = {
-        "scope": "v2 deployment readiness without changing the live demo or database",
+        "scope": (
+            "final v2 deployment readiness with Round 11 retained only as a historical comparator; "
+            "guarded case outputs reproduce the archived comparison logic and are not current app outputs"
+        ),
         "artifact_checks": checks,
         "summaries": summaries,
         "round11_cases": round11_rows,
@@ -473,9 +482,9 @@ def write_outputs(
         "## Decision",
         "",
         f"- Technical loading and output validation: **{'PASS' if technical_ready else 'FAIL'}**.",
-        "- Automatic demo switch: **NOT APPROVED**.",
-        "- Live demo and database status: **unchanged; Round 11 remains active**.",
-        "- Reason: v2 is technically deployable, but its topic model has a statistically secure external macro-F1 regression on Round 10.",
+        "- Current deployment: **complete v2 gate and v2 topic pipeline**.",
+        "- Switch status: **completed after explicit supervisor approval and final integration testing**.",
+        "- Boundary: Round 10 still shows an external topic macro-F1 regression, so the deployment decision is not a claim of universal superiority.",
         "",
         "## Important Evaluation Boundary",
         "",
@@ -516,24 +525,26 @@ def write_outputs(
             "",
             "## Multilingual Regression and Integration",
             "",
-            "| Version | Structural checks | Raw semantic cases | Deployed semantic cases | Safety guards used |",
+            "The fixed-case comparison below preserves the archived guard logic solely to reproduce the historical Round 11 versus v2 decision record. The final app does not use these guards: its operational labels come from checkpoint probabilities, saved validation thresholds, and the no-complaint gate. The 44-check final integration suite is the authoritative current-app test.",
+            "",
+            "| Version | Structural checks | Raw checkpoint cases | Legacy guarded cases | Legacy guard activations |",
             "|---|---:|---:|---:|---:|",
             f"| Round 11 | {summaries['round11']['structure_passed']}/{summaries['round11']['cases']} | {summaries['round11']['raw_semantic_passed']}/{summaries['round11']['cases']} | {summaries['round11']['deployed_semantic_passed']}/{summaries['round11']['cases']} | {summaries['round11']['safety_guard_used']} |",
             f"| v2 | {summaries['v2']['structure_passed']}/{summaries['v2']['cases']} | {summaries['v2']['raw_semantic_passed']}/{summaries['v2']['cases']} | {summaries['v2']['deployed_semantic_passed']}/{summaries['v2']['cases']} | {summaries['v2']['safety_guard_used']} |",
             "",
-            f"- Deployed outputs changed on {changed}/{len(comparison)} fixed cases.",
-            f"- v2 deployed regressions relative to passing Round 11 cases: {', '.join(v2_regressions) if v2_regressions else 'none'}.",
-            f"- v2 deployed improvements relative to failing Round 11 cases: {', '.join(v2_improvements) if v2_improvements else 'none'}.",
+            f"- Legacy guarded outputs changed on {changed}/{len(comparison)} fixed cases.",
+            f"- v2 legacy-guarded regressions relative to passing Round 11 cases: {', '.join(v2_regressions) if v2_regressions else 'none'}.",
+            f"- v2 legacy-guarded improvements relative to failing Round 11 cases: {', '.join(v2_improvements) if v2_improvements else 'none'}.",
             f"- Streamlit v2 override startup: {'PASS' if streamlit_result.get('http_200') else 'FAIL'} ({streamlit_result.get('detail')}).",
-            f"- Existing Round 11 software suite after the configuration change: {legacy_tests['passed']}/{legacy_tests['total']} passed.",
+            f"- Final v2 integration suite: {final_test_summary['passed']}/{final_test_summary['total']} passed.",
             "- These fixed examples are deterministic regression checks, not an accuracy estimate or substitute for held-out evaluation.",
             "",
             "## Recommendation",
             "",
-            "1. Keep the Round 11 topic and gate paths active in the current demo and database.",
-            "2. Retain v2 as the strongest controlled-benchmark candidate and as evidence that native Malay augmentation improves the gate and several multi-label matching metrics.",
+            "1. Keep the complete v2 gate and topic paths active in the demo and database.",
+            "2. Retain Round 11 only as development history and a cross-generation comparator.",
             "3. Do not claim broad external topic improvement. Report the Round 10 macro-F1 regression and the simultaneous micro/subset/hamming gains.",
-            "4. If a deployment upgrade is still desired, evaluate a hybrid candidate using the v2 gate with the current topic model on controlled test, Path B, native Malay, and Round 10 before switching.",
+            "4. Do not deploy the rejected hybrid candidate; the complete v2 pipeline performed better on the Malay evidence used for the deployment decision.",
             "5. Do not tune thresholds on Round 10; it remains frozen held-out evidence.",
             "",
             "## Files",
