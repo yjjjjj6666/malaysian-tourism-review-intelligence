@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+torch
+transformers
+sentencepiece
+sentence-transformers
+pyarrow
+requests
+selenium
+sqlalchemy
+psycopg[binary]
+google-play-scraper

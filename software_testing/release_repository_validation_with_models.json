@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "total": 31,
+    "passed": 31,
+    "failed": 0,
+    "all_passed": true,
+    "models_required": true
+  },
+  "checks": [
+    {
+      "check": "required: README.md",
+      "passed": true,
+      "detail": "README.md"
+    },
+    {
+      "check": "required: DATA_AND_MODEL_ACCESS.md",
+      "passed": true,
+      "detail": "DATA_AND_MODEL_ACCESS.md"
+    },
+    {
+      "check": "required: REPRODUCIBILITY.md",
+      "passed": true,
+      "detail": "REPRODUCIBILITY.md"
+    },
+    {
+      "check": "required: MODEL_MANIFEST.json",
+      "passed": true,
+      "detail": "MODEL_MANIFEST.json"
+    },
+    {
+      "check": "required: app_upgrade.py",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "required: config.py",
+      "passed": true,
+      "detail": "config.py"
+    },
+    {
+      "check": "required: data/db/reviews.db",
+      "passed": true,
+      "detail": "data/db/reviews.db"
+    },
+    {
+      "check": "required: results/upgrade_app_reviews_enriched.parquet",
+      "passed": true,
+      "detail": "results/upgrade_app_reviews_enriched.parquet"
+    },
+    {
+      "check": "required: results/upgrade_governance_theme_summary.csv",
+      "passed": true,
+      "detail": "results/upgrade_governance_theme_summary.csv"
+    },
+    {
+      "check": "required: models/my_tourxlm_r/config.json",
+      "passed": true,
+      "detail": "models/my_tourxlm_r/config.json"
+    },
+    {
+      "check": "required: software_testing/run_v2_final_integration_tests.py",
+      "passed": true,
+      "detail": "software_testing/run_v2_final_integration_tests.py"
+    },
+    {
+      "check": "required: docs/thesis/YANG_JIONG_COMPLETE_P2_FOR_SUPERVISOR_REVIEW_2026-08-09.docx",
+      "passed": true,
+      "detail": "docs/thesis/YANG_JIONG_COMPLETE_P2_FOR_SUPERVISOR_REVIEW_2026-08-09.docx"
+    },
+    {
+      "check": "required: docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-17.pptx",
+      "passed": true,
+      "detail": "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-17.pptx"
+    },
+    {
+      "check": "no regular Git file reaches 100 MiB",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "check": "no credential pattern in release text",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "check": "no row-level model prediction export in public snapshot",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "check": "app evidence marker: 0.7122",
+      "passed": true,
+      "detail": "0.7122"
+    },
+    {
+      "check": "app evidence marker: 0.6924",
+      "passed": true,
+      "detail": "0.6924"
+    },
+    {
+      "check": "app evidence marker: 0.0198",
+      "passed": true,
+      "detail": "0.0198"
+    },
+    {
+      "check": "app evidence marker: 0.0074",
+      "passed": true,
+      "detail": "0.0074"
+    },
+    {
+      "check": "app evidence marker: 0.0322",
+      "passed": true,
+      "detail": "0.0322"
+    },
+    {
+      "check": "model manifest has three models",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "check": "model exists: v2 topic classifier",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42\\model_state.pt"
+    },
+    {
+      "check": "model hash: v2 topic classifier",
+      "passed": true,
+      "detail": "F3C3319FC87682B5B00E76C13D1056F55D488C585BD53CEE9003CF7B1D5379A7"
+    },
+    {
+      "check": "model exists: v2 complaint gate",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42\\model_state.pt"
+    },
+    {
+      "check": "model hash: v2 complaint gate",
+      "passed": true,
+      "detail": "7B0980BFDD86BDFB917889EE10F6B72B784F187B8645B076E717756F901D2F14"
+    },
+    {
+      "check": "model exists: grouped sentiment XLM-R",
+      "passed": true,
+      "detail": "models\\xlmr_sentiment_grouped_v1_seed42\\model.safetensors"
+    },
+    {
+      "check": "model hash: grouped sentiment XLM-R",
+      "passed": true,
+      "detail": "98895C56C256A18B8875F984AFBC2E27BC1934BD9E37DBCA62DE34544B649E2B"
+    },
+    {
+      "check": "release database is marked as a public fixture",
+      "passed": true,
+      "detail": "complaint_state_predictions, governance_signals, governance_theme_summary, human_feedback, raw_reviews, refresh_metadata, release_fixture_metadata, theme_predictions, thesis_p2_evidence_status, thesis_v2_deployment_status"
+    },
+    {
+      "check": "release database contains no raw review rows",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "dashboard export is explicitly synthetic",
+      "passed": true,
+      "detail": "{\"generated_for\": \"public GitHub software snapshot\", \"release_fixture\": true, \"contains_real_review_text\": false, \"enriched_review_rows\": 88, \"governance_signal_rows\": 64, \"governance_theme_rows\": 8, \"db_backend\": \"sqlite_metadata_fixture\", \"db_path\": \"data/db/reviews.db\", \"note\": \"Research metrics are stored separately; these rows are synthetic UI examples only.\"}"
+    }
+  ]
+}

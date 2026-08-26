@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software snapshot, please cite the thesis and this repository."
+title: "MY-TourXLM-R: Multilingual Malaysian Tourism Review Intelligence"
+type: software
+authors:
+  - family-names: "Yang"
+    given-names: "Jiong"
+version: "2.0.0"
+date-released: "2026-08-26"
+repository-code: "https://github.com/yjjjjj6666/malaysia-tourism-review-intelligence"
+url: "https://github.com/yjjjjj6666/malaysia-tourism-review-intelligence"
+keywords:
+  - multilingual text mining
+  - multi-label complaint classification
+  - Malaysian tourism reviews
+  - domain-adapted XLM-R
+  - paired bootstrap confidence intervals

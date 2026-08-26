@@ -1,0 +1,190 @@
+{
+  "summary": {
+    "total": 26,
+    "passed": 26,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "name": "Whitespace-only input remains disabled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_EN enables analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_EN keeps complete v2 pipeline available",
+      "passed": true,
+      "detail": "v2 Gate\n\ncomplaint"
+    },
+    {
+      "name": "CUSTOM_EN returns expected gate",
+      "passed": true,
+      "detail": "complaint"
+    },
+    {
+      "name": "CUSTOM_EN returns legal topic state",
+      "passed": true,
+      "detail": "Selected Topics\n\n2 selected"
+    },
+    {
+      "name": "CUSTOM_ZH enables analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_ZH keeps complete v2 pipeline available",
+      "passed": true,
+      "detail": "v2 Gate\n\ncomplaint"
+    },
+    {
+      "name": "CUSTOM_ZH returns expected gate",
+      "passed": true,
+      "detail": "complaint"
+    },
+    {
+      "name": "CUSTOM_ZH returns legal topic state",
+      "passed": true,
+      "detail": "Selected Topics\n\n2 selected"
+    },
+    {
+      "name": "CUSTOM_MS enables analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_MS keeps complete v2 pipeline available",
+      "passed": true,
+      "detail": "v2 Gate\n\ncomplaint"
+    },
+    {
+      "name": "CUSTOM_MS returns expected gate",
+      "passed": true,
+      "detail": "complaint"
+    },
+    {
+      "name": "CUSTOM_MS returns legal topic state",
+      "passed": true,
+      "detail": "Selected Topics\n\n2 selected"
+    },
+    {
+      "name": "CUSTOM_MIXED_UNICODE enables analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_MIXED_UNICODE keeps complete v2 pipeline available",
+      "passed": true,
+      "detail": "v2 Gate\n\ncomplaint"
+    },
+    {
+      "name": "CUSTOM_MIXED_UNICODE returns expected gate",
+      "passed": true,
+      "detail": "complaint"
+    },
+    {
+      "name": "CUSTOM_MIXED_UNICODE returns legal topic state",
+      "passed": true,
+      "detail": "Selected Topics\n\n2 selected"
+    },
+    {
+      "name": "CUSTOM_POSITIVE enables analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_POSITIVE keeps complete v2 pipeline available",
+      "passed": true,
+      "detail": "v2 Gate\n\nno_complaint"
+    },
+    {
+      "name": "CUSTOM_POSITIVE returns expected gate",
+      "passed": true,
+      "detail": "no_complaint"
+    },
+    {
+      "name": "CUSTOM_POSITIVE returns legal topic state",
+      "passed": true,
+      "detail": "Selected Topics\n\n0 selected"
+    },
+    {
+      "name": "CUSTOM_POSITIVE suppresses operational topics",
+      "passed": true,
+      "detail": "Selected Topics\n\n0 selected"
+    },
+    {
+      "name": "CUSTOM_LONG enables analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CUSTOM_LONG keeps complete v2 pipeline available",
+      "passed": true,
+      "detail": "v2 Gate\n\ncomplaint"
+    },
+    {
+      "name": "CUSTOM_LONG returns expected gate",
+      "passed": true,
+      "detail": "complaint"
+    },
+    {
+      "name": "CUSTOM_LONG returns legal topic state",
+      "passed": true,
+      "detail": "Selected Topics\n\n3 selected"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CUSTOM_EN",
+      "characters": 85,
+      "expected_gate": "complaint",
+      "observed_gate": "complaint",
+      "topic_metric": "Selected Topics |  | 2 selected",
+      "latency_seconds": 4.1
+    },
+    {
+      "id": "CUSTOM_ZH",
+      "characters": 25,
+      "expected_gate": "complaint",
+      "observed_gate": "complaint",
+      "topic_metric": "Selected Topics |  | 2 selected",
+      "latency_seconds": 3.3
+    },
+    {
+      "id": "CUSTOM_MS",
+      "characters": 67,
+      "expected_gate": "complaint",
+      "observed_gate": "complaint",
+      "topic_metric": "Selected Topics |  | 2 selected",
+      "latency_seconds": 3.5
+    },
+    {
+      "id": "CUSTOM_MIXED_UNICODE",
+      "characters": 69,
+      "expected_gate": "complaint",
+      "observed_gate": "complaint",
+      "topic_metric": "Selected Topics |  | 2 selected",
+      "latency_seconds": 4.2
+    },
+    {
+      "id": "CUSTOM_POSITIVE",
+      "characters": 50,
+      "expected_gate": "no_complaint",
+      "observed_gate": "no_complaint",
+      "topic_metric": "Selected Topics |  | 0 selected",
+      "latency_seconds": 3.3
+    },
+    {
+      "id": "CUSTOM_LONG",
+      "characters": 5849,
+      "expected_gate": "complaint",
+      "observed_gate": "complaint",
+      "topic_metric": "Selected Topics |  | 3 selected",
+      "latency_seconds": 4.2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "threshold": 0.625,
+  "accuracy": 0.92,
+  "precision": 0.9280575539568345,
+  "recall": 0.9847328244274809,
+  "f1": 0.9555555555555556,
+  "support_positive": 131,
+  "support_negative": 19,
+  "false_positive": 10,
+  "false_negative": 2,
+  "roc_auc": 0.8308557653676175,
+  "model_key": "my_tourxlm_r_gate",
+  "model_dir": "/content/drive/MyDrive/P2/第二次/path_ab_native_malay_v2_outputs/v2_augmented_gate_5seed/my_tourxlm_r_gate/seed_42",
+  "data_csv": "/content/path_ab_native_malay_v2/data/path_ab_native_malay_expanded_benchmark_20260807/gate_model/native_malay_heldout.csv",
+  "threshold_source": "saved validation threshold"
+}

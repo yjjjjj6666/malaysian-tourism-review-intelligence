@@ -1,0 +1,7 @@
+﻿test_id,category,title,objective,input_summary,expected_result
+DQ-01,data_quality,Dashboard row consistency,Verify dashboard dataset and enriched export row counts remain aligned.,dashboard_dataset.csv + upgrade_app_reviews_enriched.csv,Both row counts should match.
+DQ-02,data_quality,Required column presence,Verify key analytical columns exist in the dashboard dataset.,"platform, date, text, rating, final_lang, label",All required columns should exist.
+DQ-03,data_quality,Date parse integrity,Verify dashboard date parsing success rate remains effectively complete.,dashboard_dataset.csv date column,Date parse rate should be at least 0.99.
+DQ-04,data_quality,Language coverage,"Verify multilingual coverage still includes English, Malay, Chinese, and mixed-language rows.",dashboard_dataset.csv final_lang,"en, ms, zh, and mixed should all be present."
+DQ-05,data_quality,Platform coverage,Verify the active sources still include the three expected platforms.,dashboard_dataset.csv platform,"google_play, tripadvisor, and google_reviews should all be present."
+DQ-06,data_quality,Google Play source diversity,Verify the expanded Google Play travel-app source set is no longer limited to Agoda only.,dashboard_dataset.csv google_play item_name distribution,"At least three distinct Google Play app ids should be present, including one non-Agoda travel app."

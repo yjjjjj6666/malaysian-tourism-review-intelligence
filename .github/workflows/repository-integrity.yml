@@ -1,0 +1,31 @@
+name: Repository integrity
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  model-free-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Compile Python sources
+        run: >-
+          python -m compileall
+          app_upgrade.py complaint_state.py config.py dataforseo_client.py
+          emotion_layer.py governance_engine.py review_lab_analysis.py
+          review_store.py supervised_model_support.py time_intelligence.py
+          pipelines scripts software_testing
+
+      - name: Validate release contract and secret boundary
+        run: python scripts/validate_release_repository.py

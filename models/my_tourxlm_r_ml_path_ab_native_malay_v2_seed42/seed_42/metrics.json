@@ -1,0 +1,413 @@
+{
+  "model": "my_tourxlm_r_ml",
+  "seed": 42,
+  "backbone": "/content/path_ab_native_malay_v2/models/my_tourxlm_r",
+  "task": "multi-label complaint topic identification",
+  "labels": [
+    "food",
+    "service",
+    "facility_condition",
+    "cleanliness",
+    "value",
+    "location_access",
+    "other"
+  ],
+  "config": {
+    "max_len": 256,
+    "batch_size": 16,
+    "grad_accum": 2,
+    "epochs": 12,
+    "patience": 3,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.08,
+    "dropout": 0.2,
+    "head_type": "plain",
+    "label_dim": 128,
+    "label_corr_scale": 0.2,
+    "threshold_mode": "per_label",
+    "selection_metric": "macro_f1",
+    "pos_weight": [
+      1.6465164422988892,
+      2.0,
+      3.5078535079956055,
+      3.938814640045166,
+      3.4305317401885986,
+      10.7409086227417,
+      4.415094375610352
+    ]
+  },
+  "best_epoch": 9,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.015014864412355,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.5727524588820101,
+      "val_macro_f1": 0.5727524588820101,
+      "val_micro_f1": 0.5892857142857143,
+      "val_samples_f1": 0.5582633053221289,
+      "seconds": 9.628782749176025
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6942568616366681,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7071802632614969,
+      "val_macro_f1": 0.7071802632614969,
+      "val_micro_f1": 0.7302452316076294,
+      "val_samples_f1": 0.7165966386554622,
+      "seconds": 9.617097616195679
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5454202759781002,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.735690927608857,
+      "val_macro_f1": 0.735690927608857,
+      "val_micro_f1": 0.7537953795379538,
+      "val_samples_f1": 0.7434873949579831,
+      "seconds": 9.548522233963013
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.44915191718825587,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7444453420903036,
+      "val_macro_f1": 0.7444453420903036,
+      "val_micro_f1": 0.773224043715847,
+      "val_samples_f1": 0.7585434173669466,
+      "seconds": 9.392767429351807
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.37964759169169415,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7416736441792515,
+      "val_macro_f1": 0.7416736441792515,
+      "val_micro_f1": 0.7764371894960965,
+      "val_samples_f1": 0.7658263305322128,
+      "seconds": 9.236106872558594
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.32797859765497256,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7536667191442287,
+      "val_macro_f1": 0.7536667191442287,
+      "val_micro_f1": 0.7881844380403458,
+      "val_samples_f1": 0.7775910364145658,
+      "seconds": 9.299592733383179
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.28790751071991744,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7486907880290702,
+      "val_macro_f1": 0.7486907880290702,
+      "val_micro_f1": 0.7795438838977194,
+      "val_samples_f1": 0.7642857142857142,
+      "seconds": 9.329782247543335
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2561718759437402,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7468751246667055,
+      "val_macro_f1": 0.7468751246667055,
+      "val_micro_f1": 0.7836853605243991,
+      "val_samples_f1": 0.7703081232492996,
+      "seconds": 9.288256645202637
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2301697840017301,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7554969551633912,
+      "val_macro_f1": 0.7554969551633912,
+      "val_micro_f1": 0.7902298850574713,
+      "val_samples_f1": 0.7803921568627452,
+      "seconds": 9.236292600631714
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.21025330913655552,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7497913973637821,
+      "val_macro_f1": 0.7497913973637821,
+      "val_micro_f1": 0.7838616714697406,
+      "val_samples_f1": 0.7708683473389356,
+      "seconds": 9.339425325393677
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.19388098711216892,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7478472012114141,
+      "val_macro_f1": 0.7478472012114141,
+      "val_micro_f1": 0.7838412473423104,
+      "val_samples_f1": 0.7738095238095237,
+      "seconds": 9.37696385383606
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.19042020295689135,
+      "val_selection_metric": "macro_f1",
+      "val_selection_score": 0.7514804047306513,
+      "val_macro_f1": 0.7514804047306513,
+      "val_micro_f1": 0.7894361170592434,
+      "val_samples_f1": 0.7772408963585434,
+      "seconds": 9.29496955871582
+    }
+  ],
+  "threshold": [
+    0.8000000000000003,
+    0.6000000000000002,
+    0.8500000000000002,
+    0.8000000000000003,
+    0.7500000000000002,
+    0.8500000000000002,
+    0.45000000000000007
+  ],
+  "threshold_info": {
+    "mode": "per_label",
+    "records": [
+      {
+        "label": "food",
+        "threshold": 0.8000000000000003,
+        "val_f1": 0.8278145695364238
+      },
+      {
+        "label": "service",
+        "threshold": 0.6000000000000002,
+        "val_f1": 0.74235807860262
+      },
+      {
+        "label": "facility_condition",
+        "threshold": 0.8500000000000002,
+        "val_f1": 0.8303571428571429
+      },
+      {
+        "label": "cleanliness",
+        "threshold": 0.8000000000000003,
+        "val_f1": 0.8110599078341014
+      },
+      {
+        "label": "value",
+        "threshold": 0.7500000000000002,
+        "val_f1": 0.8869565217391304
+      },
+      {
+        "label": "location_access",
+        "threshold": 0.8500000000000002,
+        "val_f1": 0.66
+      },
+      {
+        "label": "other",
+        "threshold": 0.45000000000000007,
+        "val_f1": 0.5348837209302325
+      }
+    ]
+  },
+  "val": {
+    "n": 476,
+    "subset_accuracy": 0.5630252100840336,
+    "hamming_loss": 0.08763505402160865,
+    "micro_precision": 0.7724719101123596,
+    "micro_recall": 0.8088235294117647,
+    "micro_f1": 0.7902298850574713,
+    "macro_precision": 0.739066299003966,
+    "macro_recall": 0.7837211098475657,
+    "macro_f1": 0.7554969551633912,
+    "weighted_f1": 0.7956005851102921,
+    "samples_f1": 0.7803921568627452,
+    "true_label_cardinality": 1.4285714626312256,
+    "pred_label_cardinality": 1.495798319327731,
+    "label_cardinality_mae": 0.3487394957983193,
+    "per_label": {
+      "food": {
+        "support": 146,
+        "predicted": 157,
+        "precision": 0.7961783439490446,
+        "recall": 0.8561643835616438,
+        "f1": 0.8250825082508251
+      },
+      "service": {
+        "support": 100,
+        "predicted": 129,
+        "precision": 0.6589147286821705,
+        "recall": 0.85,
+        "f1": 0.74235807860262
+      },
+      "facility_condition": {
+        "support": 122,
+        "predicted": 104,
+        "precision": 0.9038461538461539,
+        "recall": 0.7704918032786885,
+        "f1": 0.831858407079646
+      },
+      "cleanliness": {
+        "support": 112,
+        "predicted": 106,
+        "precision": 0.8301886792452831,
+        "recall": 0.7857142857142857,
+        "f1": 0.8073394495412844
+      },
+      "value": {
+        "support": 118,
+        "predicted": 112,
+        "precision": 0.9107142857142857,
+        "recall": 0.864406779661017,
+        "f1": 0.8869565217391304
+      },
+      "location_access": {
+        "support": 47,
+        "predicted": 53,
+        "precision": 0.6226415094339622,
+        "recall": 0.7021276595744681,
+        "f1": 0.66
+      },
+      "other": {
+        "support": 35,
+        "predicted": 51,
+        "precision": 0.45098039215686275,
+        "recall": 0.6571428571428571,
+        "f1": 0.5348837209302325
+      }
+    }
+  },
+  "test": {
+    "n": 475,
+    "subset_accuracy": 0.5073684210526316,
+    "hamming_loss": 0.10255639097744361,
+    "micro_precision": 0.7353801169590644,
+    "micro_recall": 0.7586726998491704,
+    "micro_f1": 0.746844840386043,
+    "macro_precision": 0.6997227984021821,
+    "macro_recall": 0.7434457934449182,
+    "macro_f1": 0.7154552192042667,
+    "weighted_f1": 0.7517830169610903,
+    "samples_f1": 0.7385263157894737,
+    "true_label_cardinality": 1.3957895040512085,
+    "pred_label_cardinality": 1.44,
+    "label_cardinality_mae": 0.36,
+    "per_label": {
+      "food": {
+        "support": 152,
+        "predicted": 145,
+        "precision": 0.7655172413793103,
+        "recall": 0.7302631578947368,
+        "f1": 0.7474747474747475
+      },
+      "service": {
+        "support": 78,
+        "predicted": 110,
+        "precision": 0.6090909090909091,
+        "recall": 0.8589743589743589,
+        "f1": 0.7127659574468085
+      },
+      "facility_condition": {
+        "support": 122,
+        "predicted": 111,
+        "precision": 0.8018018018018018,
+        "recall": 0.7295081967213115,
+        "f1": 0.7639484978540773
+      },
+      "cleanliness": {
+        "support": 112,
+        "predicted": 104,
+        "precision": 0.8365384615384616,
+        "recall": 0.7767857142857143,
+        "f1": 0.8055555555555556
+      },
+      "value": {
+        "support": 118,
+        "predicted": 111,
+        "precision": 0.8558558558558559,
+        "recall": 0.8050847457627118,
+        "f1": 0.8296943231441049
+      },
+      "location_access": {
+        "support": 47,
+        "predicted": 56,
+        "precision": 0.625,
+        "recall": 0.7446808510638298,
+        "f1": 0.6796116504854369
+      },
+      "other": {
+        "support": 34,
+        "predicted": 47,
+        "precision": 0.40425531914893614,
+        "recall": 0.5588235294117647,
+        "f1": 0.4691358024691358
+      }
+    }
+  },
+  "natural_audit": {
+    "n": 353,
+    "subset_accuracy": 0.5524079320113314,
+    "hamming_loss": 0.07972480777013355,
+    "micro_precision": 0.7974683544303798,
+    "micro_recall": 0.8384030418250951,
+    "micro_f1": 0.8174235403151066,
+    "macro_precision": 0.6389547969700642,
+    "macro_recall": 0.6380495962877725,
+    "macro_f1": 0.6274385563873173,
+    "weighted_f1": 0.813980106609259,
+    "samples_f1": 0.8221367867260218,
+    "true_label_cardinality": 1.4900850057601929,
+    "pred_label_cardinality": 1.56657223796034,
+    "label_cardinality_mae": 0.40509915014164305,
+    "per_label": {
+      "food": {
+        "support": 231,
+        "predicted": 262,
+        "precision": 0.8053435114503816,
+        "recall": 0.9134199134199135,
+        "f1": 0.8559837728194726
+      },
+      "service": {
+        "support": 118,
+        "predicted": 135,
+        "precision": 0.7703703703703704,
+        "recall": 0.8813559322033898,
+        "f1": 0.8221343873517787
+      },
+      "facility_condition": {
+        "support": 23,
+        "predicted": 11,
+        "precision": 0.6363636363636364,
+        "recall": 0.30434782608695654,
+        "f1": 0.4117647058823529
+      },
+      "cleanliness": {
+        "support": 16,
+        "predicted": 18,
+        "precision": 0.6111111111111112,
+        "recall": 0.6875,
+        "f1": 0.6470588235294118
+      },
+      "value": {
+        "support": 124,
+        "predicted": 110,
+        "precision": 0.9272727272727272,
+        "recall": 0.8225806451612904,
+        "f1": 0.8717948717948718
+      },
+      "location_access": {
+        "support": 7,
+        "predicted": 8,
+        "precision": 0.5,
+        "recall": 0.5714285714285714,
+        "f1": 0.5333333333333333
+      },
+      "other": {
+        "support": 7,
+        "predicted": 9,
+        "precision": 0.2222222222222222,
+        "recall": 0.2857142857142857,
+        "f1": 0.25
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+item_name,total_reviews,avg_rating,negative_reviews,negative_ratio,complaint_reviews,complaint_ratio,unresolved_reviews,unresolved_ratio,recent_reviews,recent_unresolved_reviews,owner_reply_coverage,top_theme,location,platform,risk_score
+Demo Attraction Melaka,22,2.091,16,0.7273,16,0.7273,5,0.2273,6,0,0.0,Scam / Fake listing / Trust problems,Melaka,google_play,1.868
+Demo Hotel Kuala Lumpur,22,2.091,16,0.7273,16,0.7273,5,0.2273,6,0,1.0,Food quality / Dining problems,Kuala Lumpur,tripadvisor,1.868
+Demo Restaurant Penang,22,2.818,16,0.7273,16,0.7273,5,0.2273,5,0,0.0,Booking / Refund / Reservation problems,Penang,tripadvisor,1.868
+Demo Travel App,22,2.818,16,0.7273,16,0.7273,6,0.2727,6,0,0.0,Cleanliness / Environment / Facility problems,Malaysia,google_reviews,1.986

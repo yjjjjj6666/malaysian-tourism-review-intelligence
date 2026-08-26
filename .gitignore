@@ -1,0 +1,49 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.runtime_cache/
+.streamlit/secrets.toml
+.env
+
+# Credentials and local databases
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+!data/db/reviews.db
+
+# Raw/private research data and annotator workbooks
+data/raw/
+data/processed/
+data/external_sources/
+data/**/*annotator*
+data/**/*annotation*
+data/**/*.xlsx
+data/**/*.xls
+
+# Large model weights are distributed as GitHub Release assets.
+models/**/model_state.pt
+models/**/model.safetensors
+models/**/pytorch_model.bin
+models/**/*predictions.csv
+
+# Derived row-level evidence is not part of the public snapshot.
+data/error_analysis/
+analysis/*.md
+analysis/*.json
+
+# Runtime and generated outputs
+output/
+outputs/
+tmp/
+*.log
+*.zip
+software_testing/v2_demo_e2e_*/
+software_testing/v2_demo_stress_*/
+software_testing/v2_final_integration_*/
+software_testing/v2_final_synchronization_*/
+software_testing/v2_review_lab_custom_input_*/

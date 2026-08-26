@@ -1,0 +1,117 @@
+{
+  "total": 22,
+  "passed": 22,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "master row count",
+      "passed": true,
+      "details": "observed=15025, expected=15025"
+    },
+    {
+      "name": "train row count",
+      "passed": true,
+      "details": "observed=10517, expected=10517"
+    },
+    {
+      "name": "train unique hashes",
+      "passed": true,
+      "details": "duplicate_hashes=0"
+    },
+    {
+      "name": "train complete text and labels",
+      "passed": true,
+      "details": "required columns contain no missing values"
+    },
+    {
+      "name": "validation row count",
+      "passed": true,
+      "details": "observed=2254, expected=2254"
+    },
+    {
+      "name": "validation unique hashes",
+      "passed": true,
+      "details": "duplicate_hashes=0"
+    },
+    {
+      "name": "validation complete text and labels",
+      "passed": true,
+      "details": "required columns contain no missing values"
+    },
+    {
+      "name": "test row count",
+      "passed": true,
+      "details": "observed=2254, expected=2254"
+    },
+    {
+      "name": "test unique hashes",
+      "passed": true,
+      "details": "duplicate_hashes=0"
+    },
+    {
+      "name": "test complete text and labels",
+      "passed": true,
+      "details": "required columns contain no missing values"
+    },
+    {
+      "name": "zero cross-split overlap",
+      "passed": true,
+      "details": "{\"train_validation\": 0, \"train_test\": 0, \"validation_test\": 0}"
+    },
+    {
+      "name": "split union equals master",
+      "passed": true,
+      "details": "union=15025, master=15025"
+    },
+    {
+      "name": "valid labels",
+      "passed": true,
+      "details": "labels=['neg', 'neu', 'pos']"
+    },
+    {
+      "name": "valid languages",
+      "passed": true,
+      "details": "languages=['en', 'mixed', 'ms', 'zh']"
+    },
+    {
+      "name": "conflict audit row and group counts",
+      "passed": true,
+      "details": "rows=3669, groups=58"
+    },
+    {
+      "name": "every excluded conflict group has multiple labels",
+      "passed": true,
+      "details": "minimum_label_count=2"
+    },
+    {
+      "name": "historical overlap reproduced",
+      "passed": true,
+      "details": "{\"train_validation\": 442, \"train_test\": 423, \"validation_test\": 142}"
+    },
+    {
+      "name": "checksum master",
+      "passed": true,
+      "details": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\data\\sentiment_grouped_v1\\master_deduplicated.csv"
+    },
+    {
+      "name": "checksum train",
+      "passed": true,
+      "details": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\data\\sentiment_grouped_v1\\train.csv"
+    },
+    {
+      "name": "checksum validation",
+      "passed": true,
+      "details": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\data\\sentiment_grouped_v1\\val.csv"
+    },
+    {
+      "name": "checksum test",
+      "passed": true,
+      "details": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\data\\sentiment_grouped_v1\\test.csv"
+    },
+    {
+      "name": "checksum conflicts",
+      "passed": true,
+      "details": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\data\\sentiment_grouped_v1\\label_conflict_rows.csv"
+    }
+  ]
+}

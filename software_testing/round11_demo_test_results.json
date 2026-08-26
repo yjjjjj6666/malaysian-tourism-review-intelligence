@@ -1,0 +1,102 @@
+{
+  "total": 19,
+  "passed": 19,
+  "failed": 0,
+  "checks": [
+    {
+      "test": "app_upgrade.py exists",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Round 11 gate metrics",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Round 11 gate model weights",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Round 11 gate tokenizer",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Round 11 topic metrics",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Round 11 topic model weights",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Round 11 topic tokenizer",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "SQLite database",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "test": "Database table: raw_reviews",
+      "passed": true,
+      "detail": "21532 rows"
+    },
+    {
+      "test": "Database table: theme_predictions",
+      "passed": true,
+      "detail": "21532 rows"
+    },
+    {
+      "test": "Database table: complaint_state_predictions",
+      "passed": true,
+      "detail": "21532 rows"
+    },
+    {
+      "test": "Database table: governance_signals",
+      "passed": true,
+      "detail": "3174 rows"
+    },
+    {
+      "test": "Database table: thesis_round9_model_summary",
+      "passed": true,
+      "detail": "2 rows"
+    },
+    {
+      "test": "Database table: thesis_round9_user_study_likert_summary",
+      "passed": true,
+      "detail": "6 rows"
+    },
+    {
+      "test": "Database table: thesis_round10_new_audit_like_gold",
+      "passed": true,
+      "detail": "300 rows"
+    },
+    {
+      "test": "Database table: thesis_round11_deployment_status",
+      "passed": true,
+      "detail": "5 rows"
+    },
+    {
+      "test": "Database table: human_feedback",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "test": "Human feedback insert/read flow",
+      "passed": true,
+      "detail": "insert/read/delete ok"
+    },
+    {
+      "test": "Compile app_upgrade.py",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

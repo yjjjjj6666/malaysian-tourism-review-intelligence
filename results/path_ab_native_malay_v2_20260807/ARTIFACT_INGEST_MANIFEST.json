@@ -1,0 +1,58 @@
+{
+  "ingest_date": "2026-08-07",
+  "source_archives": [
+    {
+      "name": "path_ab_native_malay_v2_topic_seed42_model.zip",
+      "bytes": 1034065664,
+      "entries": 9,
+      "sha256": "f04b4e4f83e774d780f8484ef5de4b170d6287162bb9dee02915744a5f351956",
+      "crc_check": "passed",
+      "unsafe_path_entries": 0,
+      "deleted_after_verified_extraction": true
+    },
+    {
+      "name": "path_ab_native_malay_v2_gate_seed42_model.zip",
+      "bytes": 1034223000,
+      "entries": 9,
+      "sha256": "f589ae38e201e41baead6da63d17d0703c97b07c9ad4e08d965e2b49a9edba20",
+      "crc_check": "passed",
+      "unsafe_path_entries": 0,
+      "deleted_after_verified_extraction": true
+    },
+    {
+      "name": "path_ab_native_malay_v2_reports_only.zip",
+      "bytes": 10372608,
+      "entries": 207,
+      "sha256": "cbe9f9a44f31b74ab863f8500aef718f30ae506434f31dc36b0370a0c3c0a8d4",
+      "crc_check": "passed",
+      "unsafe_path_entries": 0,
+      "deleted_after_verified_extraction": true
+    }
+  ],
+  "extracted_destinations": {
+    "reports": "results/path_ab_native_malay_v2_20260807",
+    "topic_model": "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42",
+    "gate_model": "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42"
+  },
+  "model_verification": {
+    "topic_files": 9,
+    "topic_extracted_bytes": 1130069115,
+    "topic_parameters": 278049031,
+    "gate_files": 9,
+    "gate_extracted_bytes": 1130424339,
+    "gate_parameters": 278044417,
+    "model_report_metrics_hash_match": true,
+    "model_report_test_prediction_hash_match": true,
+    "topic_cpu_smoke_test": "passed",
+    "gate_cpu_smoke_test": "passed"
+  },
+  "report_validation_before_manifest": {
+    "json_files": 81,
+    "json_parse_errors": 0,
+    "csv_files": 130,
+    "csv_parse_errors": 0,
+    "paired_bootstrap_files": 12,
+    "missing_expected_files": 0
+  },
+  "deployment_decision": "Archived as the strongest current P2 controlled-benchmark candidate and a deployment candidate. The live Round 11 app was not overwritten because v2 has a controlled-test gate regression and still requires the full multilingual regression and Streamlit integration suite."
+}

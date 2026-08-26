@@ -1,0 +1,111 @@
+{
+  "model": "xlmr",
+  "seed": 42,
+  "model_name": "FacebookAI/xlm-roberta-base",
+  "validation_accuracy": 0.9343389529724934,
+  "validation_macro_f1": 0.7382142912634916,
+  "validation_weighted_f1": 0.9324140449092171,
+  "test_accuracy": 0.9148181011535049,
+  "test_macro_f1": 0.7104979521701494,
+  "test_weighted_f1": 0.9156434752350322,
+  "validation_report": {
+    "neg": {
+      "precision": 0.9298850574712644,
+      "recall": 0.9540094339622641,
+      "f1-score": 0.9417927823050058,
+      "support": 848.0
+    },
+    "neu": {
+      "precision": 0.34375,
+      "recall": 0.28205128205128205,
+      "f1-score": 0.30985915492957744,
+      "support": 78.0
+    },
+    "pos": {
+      "precision": 0.9659090909090909,
+      "recall": 0.9600903614457831,
+      "f1-score": 0.9629909365558912,
+      "support": 1328.0
+    },
+    "accuracy": 0.9343389529724934,
+    "macro avg": {
+      "precision": 0.746514716126785,
+      "recall": 0.7320503591531097,
+      "f1-score": 0.7382142912634916,
+      "support": 2254.0
+    },
+    "weighted avg": {
+      "precision": 0.9308262207022648,
+      "recall": 0.9343389529724934,
+      "f1-score": 0.9324140449092171,
+      "support": 2254.0
+    }
+  },
+  "test_report": {
+    "neg": {
+      "precision": 0.9045454545454545,
+      "recall": 0.9375736160188457,
+      "f1-score": 0.9207634470792365,
+      "support": 849.0
+    },
+    "neu": {
+      "precision": 0.25301204819277107,
+      "recall": 0.26582278481012656,
+      "f1-score": 0.25925925925925924,
+      "support": 79.0
+    },
+    "pos": {
+      "precision": 0.9643687064291248,
+      "recall": 0.9389140271493213,
+      "f1-score": 0.9514711501719526,
+      "support": 1326.0
+    },
+    "accuracy": 0.9148181011535049,
+    "macro avg": {
+      "precision": 0.7073087363891167,
+      "recall": 0.7141034759927646,
+      "f1-score": 0.7104979521701494,
+      "support": 2254.0
+    },
+    "weighted avg": {
+      "precision": 0.9169032597344007,
+      "recall": 0.9148181011535049,
+      "f1-score": 0.9156434752350322,
+      "support": 2254.0
+    }
+  },
+  "validation_confusion_matrix": [
+    [
+      809,
+      19,
+      20
+    ],
+    [
+      31,
+      22,
+      25
+    ],
+    [
+      30,
+      23,
+      1275
+    ]
+  ],
+  "test_confusion_matrix": [
+    [
+      796,
+      30,
+      23
+    ],
+    [
+      35,
+      21,
+      23
+    ],
+    [
+      49,
+      32,
+      1245
+    ]
+  ]
+}

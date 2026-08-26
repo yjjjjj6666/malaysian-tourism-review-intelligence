@@ -1,0 +1,42 @@
+{
+  "my_tourxlm_r_ml": {
+    "best_epoch_mean": 6.8,
+    "best_epoch_std": 1.469693845669907,
+    "val_macro_f1_mean": 0.757840899139939,
+    "val_macro_f1_std": 0.009872327887678767,
+    "test_macro_f1_mean": 0.7122103674454487,
+    "test_macro_f1_std": 0.007870984241319951,
+    "test_micro_f1_mean": 0.748487068841067,
+    "test_micro_f1_std": 0.004851765466316195,
+    "test_samples_f1_mean": 0.7418245614035088,
+    "test_samples_f1_std": 0.005503114761997822,
+    "test_subset_accuracy_mean": 0.5107368421052632,
+    "test_subset_accuracy_std": 0.01480285964736586,
+    "test_hamming_loss_mean": 0.10369924812030076,
+    "test_hamming_loss_std": 0.003003907606420156,
+    "audit_macro_f1_mean": 0.6318184943907335,
+    "audit_macro_f1_std": 0.023995754111112676,
+    "audit_micro_f1_mean": 0.8190063878228593,
+    "audit_micro_f1_std": 0.006420899753679258
+  },
+  "xlmr_ml": {
+    "best_epoch_mean": 6.4,
+    "best_epoch_std": 1.3564659966250536,
+    "val_macro_f1_mean": 0.7460864184511413,
+    "val_macro_f1_std": 0.005468574483652101,
+    "test_macro_f1_mean": 0.692364566788615,
+    "test_macro_f1_std": 0.006749486255209175,
+    "test_micro_f1_mean": 0.7323920038899422,
+    "test_micro_f1_std": 0.004625340265890686,
+    "test_samples_f1_mean": 0.7233052631578948,
+    "test_samples_f1_std": 0.008356135746671762,
+    "test_subset_accuracy_mean": 0.47536842105263155,
+    "test_subset_accuracy_std": 0.01675768315126937,
+    "test_hamming_loss_mean": 0.11278195488721805,
+    "test_hamming_loss_std": 0.0027101065446180597,
+    "audit_macro_f1_mean": 0.6509870230430234,
+    "audit_macro_f1_std": 0.030120650311851863,
+    "audit_micro_f1_mean": 0.8058032751276871,
+    "audit_micro_f1_std": 0.008320651434010874
+  }
+}

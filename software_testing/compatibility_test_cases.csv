@@ -1,0 +1,5 @@
+﻿test_id,category,title,objective,input_summary,expected_result
+CP-01,compatibility,Core Python compile check,Verify the main upgraded Python files compile successfully.,app_upgrade.py + key logic modules + pipeline 09/10,All selected files should compile without syntax errors.
+CP-02,compatibility,Environment template presence,Verify env.example exists and includes DataForSEO and database placeholder keys.,env.example,Template should contain DataForSEO and database placeholders.
+CP-03,compatibility,No hardcoded DataForSEO secret in repo files,Scan text files for obvious DataForSEO credential assignment patterns.,project text files,No hardcoded login/password literal should be found.
+CP-04,compatibility,Operational refresh runner presence,Verify the scheduler-ready refresh runner exists and compiles.,pipelines/11_operational_refresh.py + ops/run_operational_refresh.ps1,Runner should compile and wrapper script should exist.

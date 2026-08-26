@@ -1,0 +1,232 @@
+{
+  "summary": {
+    "total": 44,
+    "passed": 44,
+    "failed": 0,
+    "all_passed": true,
+    "topic_model_sha256": "F3C3319FC87682B5B00E76C13D1056F55D488C585BD53CEE9003CF7B1D5379A7",
+    "gate_model_sha256": "7B0980BFDD86BDFB917889EE10F6B72B784F187B8645B076E717756F901D2F14"
+  },
+  "checks": [
+    {
+      "check": "Required artifact: app_upgrade.py",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "Required artifact: reviews.db",
+      "passed": true,
+      "detail": "data\\db\\reviews.db"
+    },
+    {
+      "check": "Required artifact: model_state.pt",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42\\model_state.pt"
+    },
+    {
+      "check": "Required artifact: metrics.json",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42\\metrics.json"
+    },
+    {
+      "check": "Required artifact: model_state.pt",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42\\model_state.pt"
+    },
+    {
+      "check": "Required artifact: metrics.json",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42\\metrics.json"
+    },
+    {
+      "check": "Required artifact: YANG_JIONG_COMPLETE_P2_FOR_SUPERVISOR_REVIEW_2026-08-09.docx",
+      "passed": true,
+      "detail": "docs\\thesis\\YANG_JIONG_COMPLETE_P2_FOR_SUPERVISOR_REVIEW_2026-08-09.docx"
+    },
+    {
+      "check": "Required artifact: v2_final_integration_results.json",
+      "passed": true,
+      "detail": "software_testing\\v2_final_integration_20260809_final\\v2_final_integration_results.json"
+    },
+    {
+      "check": "Required artifact: v2_demo_stress_results.json",
+      "passed": true,
+      "detail": "software_testing\\v2_demo_stress_20260809_final\\v2_demo_stress_results.json"
+    },
+    {
+      "check": "Required artifact: v2_demo_e2e_results.json",
+      "passed": true,
+      "detail": "software_testing\\v2_demo_e2e_20260809_final\\v2_demo_e2e_results.json"
+    },
+    {
+      "check": "Application labels match topic checkpoint",
+      "passed": true,
+      "detail": "food;service;facility_condition;cleanliness;value;location_access;other"
+    },
+    {
+      "check": "Topic checkpoint uses seven per-label thresholds",
+      "passed": true,
+      "detail": "[0.8000000000000003, 0.6000000000000002, 0.8500000000000002, 0.8000000000000003, 0.7500000000000002, 0.8500000000000002, 0.45000000000000007]"
+    },
+    {
+      "check": "Gate checkpoint threshold is valid",
+      "passed": true,
+      "detail": "0.625"
+    },
+    {
+      "check": "Application main MY result matches source",
+      "passed": true,
+      "detail": "app=0.7122; source=0.7122103674454487"
+    },
+    {
+      "check": "Application baseline result matches source",
+      "passed": true,
+      "detail": "app=0.6924; source=0.692364566788615"
+    },
+    {
+      "check": "Application delta matches source",
+      "passed": true,
+      "detail": "app=0.0198; source=0.019845800656833723"
+    },
+    {
+      "check": "Application CI lower bound matches source",
+      "passed": true,
+      "detail": "0.007403362452924067"
+    },
+    {
+      "check": "Application CI upper bound matches source",
+      "passed": true,
+      "detail": "0.03222025048290574"
+    },
+    {
+      "check": "Application seed wins match source",
+      "passed": true,
+      "detail": "{'wins': 5, 'losses': 0, 'ties': 0}"
+    },
+    {
+      "check": "Default app topic path is v2",
+      "passed": true,
+      "detail": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\github_release\\models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42"
+    },
+    {
+      "check": "Default app gate path is v2",
+      "passed": true,
+      "detail": "D:\\下载软件\\谷歌\\malaysia_tourism_demo\\github_release\\models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42"
+    },
+    {
+      "check": "Operational outputs use checkpoint thresholds without rule override",
+      "passed": true,
+      "detail": "Lexical cues are explanation-only."
+    },
+    {
+      "check": "Verified example gallery covers trilingual use",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "Database topic path matches deployed app path",
+      "passed": true,
+      "detail": "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42"
+    },
+    {
+      "check": "Database gate path matches deployed app path",
+      "passed": true,
+      "detail": "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42"
+    },
+    {
+      "check": "Database topic weight hash matches file",
+      "passed": true,
+      "detail": "F3C3319FC87682B5B00E76C13D1056F55D488C585BD53CEE9003CF7B1D5379A7"
+    },
+    {
+      "check": "Database gate weight hash matches file",
+      "passed": true,
+      "detail": "7B0980BFDD86BDFB917889EE10F6B72B784F187B8645B076E717756F901D2F14"
+    },
+    {
+      "check": "P2 evidence active topic is v2",
+      "passed": true,
+      "detail": "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42"
+    },
+    {
+      "check": "P2 evidence active gate is v2",
+      "passed": true,
+      "detail": "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42"
+    },
+    {
+      "check": "P2 evidence has no duplicate keys",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Round 9 is explicitly preserved as history",
+      "passed": true,
+      "detail": "models/my_tourxlm_r_ml_round9_targeted_eval_len256_ep12_seed42/seed_42"
+    },
+    {
+      "check": "Ingest manifest confirms model/report hash matching",
+      "passed": true,
+      "detail": "{'topic_files': 9, 'topic_extracted_bytes': 1130069115, 'topic_parameters': 278049031, 'gate_files': 9, 'gate_extracted_bytes': 1130424339, 'gate_parameters': 278044417, 'model_report_metrics_hash_match': True, 'model_report_test_prediction_hash_match': True, 'topic_cpu_smoke_test': 'passed', 'gate_cpu_smoke_test': 'passed'}"
+    },
+    {
+      "check": "Official integration suite remains 44/44",
+      "passed": true,
+      "detail": "{'total': 44, 'passed': 44, 'failed': 0, 'all_passed': True}"
+    },
+    {
+      "check": "Stress suite remains 12/12",
+      "passed": true,
+      "detail": "{'stress_total': 12, 'stress_passed': 12, 'stress_failed': 0, 'source_checks': {'tabs_present': True, 'json_and_csv_downloads_present': True, 'no_stale_round5_python_identifiers': True, 'checkpoint_thresholds_are_operational_output': True, 'label_set_matches_model': True, 'valid_utf8_chinese_cues': True, 'valid_malay_cues': True}, 'source_checks_passed': True, 'median_latency_seconds': 1.9406, 'max_latency_seconds': 2.2587}"
+    },
+    {
+      "check": "Browser end-to-end suite passes",
+      "passed": true,
+      "detail": "{'total': 35, 'passed': 35, 'failed': 0, 'all_passed': True}"
+    },
+    {
+      "check": "Database integration status is pass",
+      "passed": true,
+      "detail": "pass"
+    },
+    {
+      "check": "Final P2 cites: 0.7122",
+      "passed": true,
+      "detail": "0.7122"
+    },
+    {
+      "check": "Final P2 cites: 0.6924",
+      "passed": true,
+      "detail": "0.6924"
+    },
+    {
+      "check": "Final P2 cites: [0.0074, 0.0322]",
+      "passed": true,
+      "detail": "[0.0074, 0.0322]"
+    },
+    {
+      "check": "Final P2 cites: 44 final integration checks",
+      "passed": true,
+      "detail": "44 final integration checks"
+    },
+    {
+      "check": "Final P2 cites: FINAL_V2_INTEGRATION_TEST_REPORT.md",
+      "passed": true,
+      "detail": "FINAL_V2_INTEGRATION_TEST_REPORT.md"
+    },
+    {
+      "check": "Final P2 cites: my_tourxlm_r_ml_path_ab_native_malay_v2_seed42",
+      "passed": true,
+      "detail": "my_tourxlm_r_ml_path_ab_native_malay_v2_seed42"
+    },
+    {
+      "check": "Final P2 cites: my_tourxlm_r_gate_path_ab_native_malay_v2_seed42",
+      "passed": true,
+      "detail": "my_tourxlm_r_gate_path_ab_native_malay_v2_seed42"
+    },
+    {
+      "check": "Final browser screenshots are present",
+      "passed": true,
+      "detail": "9"
+    }
+  ]
+}

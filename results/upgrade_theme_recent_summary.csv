@@ -1,0 +1,9 @@
+broad_theme,total_count,share_ratio,recent_90d_count,recent_90d_ratio,recent_unresolved_count,recent_unresolved_ratio,previous_90d_count,trend_status,trend_label
+Booking / Refund / Reservation problems,8,0.125,0,0.0,0,0.0,2,Stable,Stable
+Scam / Fake listing / Trust problems,8,0.125,0,0.0,0,0.0,2,Stable,Stable
+Customer support / Complaint handling problems,8,0.125,0,0.0,0,0.0,3,Stable,Stable
+Technical / App / Payment problems,8,0.125,0,0.0,0,0.0,3,Stable,Stable
+Pricing / Hidden charge / Overpricing problems,8,0.125,0,0.0,0,0.0,3,Stable,Stable
+Service quality / Staff attitude problems,8,0.125,0,0.0,0,0.0,3,Stable,Stable
+Cleanliness / Environment / Facility problems,8,0.125,0,0.0,0,0.0,3,Stable,Stable
+Food quality / Dining problems,8,0.125,0,0.0,0,0.0,3,Stable,Stable

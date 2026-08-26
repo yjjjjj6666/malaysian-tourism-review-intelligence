@@ -1,0 +1,7 @@
+﻿test_id,category,title,objective,input_summary,expected_result
+WB-01,white_box,Clause splitter weighting,Verify contrastive connectors raise the weight of the following clause.,good room but dirty bathroom,Second clause weight should be higher than the first.
+WB-02,white_box,Stable UID determinism,Verify stable_review_uid returns the same hash for identical rows.,Two identical review dictionaries,UID hashes should match.
+WB-03,white_box,Input signature sensitivity,Verify complaint_input_signature changes when review text changes.,Same review metadata but different text,Input signatures should differ.
+WB-04,white_box,Time window filtering,Verify apply_time_window keeps only rows inside the chosen 90-day window.,Sample dates across 2025-12 to 2026-04 with reference 2026-04-08,Only rows in the recent 90-day range should remain.
+WB-05,white_box,Non-actionable theme exclusion,Verify compute_recent_theme_summary excludes Outlier / Mixed buckets.,Sample rows containing actionable theme and Outlier / Mixed,Summary should not contain Outlier / Mixed.
+WB-06,white_box,SQLite upsert and deletion,Verify upsert_dataframe updates rows and delete_missing_keys removes stale rows.,Temporary SQLite table with two rows then one retained row,Database should end with one updated row.

@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-05-13T23:10:06",
+  "project_root": "D:\\下载软件\\谷歌\\malaysia_tourism_demo",
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0
+  },
+  "results": [
+    {
+      "test_id": "R5-01",
+      "name": "Round 5 expanded-1500 model artifacts",
+      "status": "PASS",
+      "details": "All required files exist; model_state.pt=1060.75 MB"
+    },
+    {
+      "test_id": "R5-02",
+      "name": "Round 5 database tables",
+      "status": "PASS",
+      "details": "{\"thesis_round5_final_gold_500\": 500, \"thesis_round5_expansion_final_gold_1000\": 1000, \"thesis_round5_train_extension_safe\": 287, \"thesis_round5_expanded1500_train\": 2040, \"thesis_round5_expanded1500_test\": 528, \"thesis_round5_model_summary\": 12, \"thesis_round5_model_inventory\": 5}"
+    },
+    {
+      "test_id": "R5-03",
+      "name": "Round 5 prediction examples",
+      "status": "PASS",
+      "details": "[{\"example\": \"English multi-complaint\", \"labels\": [\"service\", \"cleanliness\"]}, {\"example\": \"Chinese access and cleanliness complaint\", \"labels\": [\"service\", \"cleanliness\"]}, {\"example\": \"Malay-English access complaint\", \"labels\": [\"location_access\"]}]"
+    },
+    {
+      "test_id": "R5-04",
+      "name": "Streamlit launch smoke test",
+      "status": "PASS",
+      "details": "HTTP 200 on port 8519"
+    }
+  ]
+}

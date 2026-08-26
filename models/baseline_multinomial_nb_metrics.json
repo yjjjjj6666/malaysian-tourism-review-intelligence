@@ -1,0 +1,109 @@
+{
+  "model_name": "TF-IDF + MultinomialNB",
+  "validation_accuracy": 0.8678650268054242,
+  "validation_macro_f1": 0.5709667048787422,
+  "validation_weighted_f1": 0.8483944687429302,
+  "test_accuracy": 0.8656998738965952,
+  "test_macro_f1": 0.5700912678301474,
+  "test_weighted_f1": 0.8470746715593208,
+  "validation_report": {
+    "neg": {
+      "precision": 0.9094650205761317,
+      "recall": 0.7129032258064516,
+      "f1-score": 0.7992766726943942,
+      "support": 930.0
+    },
+    "neu": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 110.0
+    },
+    "pos": {
+      "precision": 0.8554463554463555,
+      "recall": 0.9802909432191459,
+      "f1-score": 0.9136234419418325,
+      "support": 2131.0
+    },
+    "accuracy": 0.8678650268054242,
+    "macro avg": {
+      "precision": 0.5883037920074957,
+      "recall": 0.5643980563418659,
+      "f1-score": 0.5709667048787422,
+      "support": 3171.0
+    },
+    "weighted avg": {
+      "precision": 0.8416142076922063,
+      "recall": 0.8678650268054242,
+      "f1-score": 0.8483944687429302,
+      "support": 3171.0
+    }
+  },
+  "test_report": {
+    "neg": {
+      "precision": 0.8861256544502618,
+      "recall": 0.7271750805585392,
+      "f1-score": 0.7988200589970501,
+      "support": 931.0
+    },
+    "neu": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 109.0
+    },
+    "pos": {
+      "precision": 0.8592192691029901,
+      "recall": 0.9704502814258912,
+      "f1-score": 0.9114537444933921,
+      "support": 2132.0
+    },
+    "accuracy": 0.8656998738965952,
+    "macro avg": {
+      "precision": 0.5817816411844173,
+      "recall": 0.5658751206614768,
+      "f1-score": 0.5700912678301474,
+      "support": 3172.0
+    },
+    "weighted avg": {
+      "precision": 0.8375909413684642,
+      "recall": 0.8656998738965952,
+      "f1-score": 0.8470746715593208,
+      "support": 3172.0
+    }
+  },
+  "validation_confusion_matrix": [
+    [
+      663,
+      0,
+      267
+    ],
+    [
+      24,
+      0,
+      86
+    ],
+    [
+      42,
+      0,
+      2089
+    ]
+  ],
+  "test_confusion_matrix": [
+    [
+      677,
+      0,
+      254
+    ],
+    [
+      24,
+      0,
+      85
+    ],
+    [
+      63,
+      0,
+      2069
+    ]
+  ]
+}

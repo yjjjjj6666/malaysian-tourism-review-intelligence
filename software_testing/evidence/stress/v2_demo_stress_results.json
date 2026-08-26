@@ -1,0 +1,378 @@
+{
+  "summary": {
+    "stress_total": 12,
+    "stress_passed": 12,
+    "stress_failed": 0,
+    "source_checks": {
+      "tabs_present": true,
+      "json_and_csv_downloads_present": true,
+      "no_stale_round5_python_identifiers": true,
+      "checkpoint_thresholds_are_operational_output": true,
+      "label_set_matches_model": true,
+      "valid_utf8_chinese_cues": true,
+      "valid_malay_cues": true
+    },
+    "source_checks_passed": true,
+    "median_latency_seconds": 1.9406,
+    "max_latency_seconds": 2.2587
+  },
+  "cases": [
+    {
+      "case_id": "LONG_EN",
+      "category": "maximum-length English",
+      "characters": 5849,
+      "gate": "complaint",
+      "gate_probability": 0.99727,
+      "labels": [
+        "service",
+        "facility_condition",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.191484,
+        0.940859,
+        0.875881,
+        0.920463,
+        0.088472,
+        0.731867,
+        0.019465
+      ],
+      "review_hints": [
+        "cleanliness",
+        "location_access"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.6638,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "LONG_ZH",
+      "category": "maximum-length Chinese",
+      "characters": 1709,
+      "gate": "complaint",
+      "gate_probability": 0.996884,
+      "labels": [
+        "service",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.093447,
+        0.956533,
+        0.687433,
+        0.962675,
+        0.073159,
+        0.056283,
+        0.041223
+      ],
+      "review_hints": [
+        "service",
+        "cleanliness"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.983,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "LONG_MS",
+      "category": "maximum-length Malay",
+      "characters": 5489,
+      "gate": "complaint",
+      "gate_probability": 0.997343,
+      "labels": [
+        "service",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.079044,
+        0.957582,
+        0.848386,
+        0.811082,
+        0.039654,
+        0.058192,
+        0.060375
+      ],
+      "review_hints": [
+        "service",
+        "cleanliness"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.8377,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "TRILINGUAL",
+      "category": "English Chinese Malay code mix",
+      "characters": 66,
+      "gate": "complaint",
+      "gate_probability": 0.997903,
+      "labels": [
+        "service",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.212556,
+        0.89013,
+        0.474999,
+        0.979126,
+        0.063689,
+        0.198757,
+        0.019658
+      ],
+      "review_hints": [
+        "food",
+        "service",
+        "cleanliness",
+        "location_access"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.9921,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "CONTRAST_RECOVERY",
+      "category": "complaint followed by recovery",
+      "characters": 97,
+      "gate": "complaint",
+      "gate_probability": 0.997786,
+      "labels": [
+        "service",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.045511,
+        0.902304,
+        0.316231,
+        0.965684,
+        0.04553,
+        0.067152,
+        0.06407
+      ],
+      "review_hints": [
+        "cleanliness"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 2.0353,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "POSITIVE_ONLY",
+      "category": "positive guard",
+      "characters": 65,
+      "gate": "no_complaint",
+      "gate_probability": 0.002476,
+      "labels": [],
+      "topic_probabilities": [
+        0.178603,
+        0.811775,
+        0.186823,
+        0.074554,
+        0.083466,
+        0.987514,
+        0.121464
+      ],
+      "review_hints": [],
+      "positive_language_cues": true,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.966,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "EMOJI_UNICODE",
+      "category": "emoji and Unicode punctuation",
+      "characters": 45,
+      "gate": "complaint",
+      "gate_probability": 0.997607,
+      "labels": [
+        "service",
+        "facility_condition",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.086502,
+        0.961441,
+        0.861022,
+        0.873562,
+        0.025823,
+        0.351528,
+        0.018375
+      ],
+      "review_hints": [
+        "service",
+        "cleanliness",
+        "location_access"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 2.1043,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "HTML_LITERAL",
+      "category": "HTML and script-like literal text",
+      "characters": 70,
+      "gate": "complaint",
+      "gate_probability": 0.997546,
+      "labels": [
+        "service",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.051965,
+        0.934236,
+        0.257206,
+        0.96486,
+        0.057889,
+        0.049033,
+        0.07218
+      ],
+      "review_hints": [
+        "service",
+        "cleanliness"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.9152,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "NUMERIC_BOOKING",
+      "category": "booking identifiers and numbers",
+      "characters": 67,
+      "gate": "complaint",
+      "gate_probability": 0.993188,
+      "labels": [
+        "other"
+      ],
+      "topic_probabilities": [
+        0.015107,
+        0.297571,
+        0.025481,
+        0.021807,
+        0.03009,
+        0.022255,
+        0.96897
+      ],
+      "review_hints": [],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 2.2587,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "SHORT_MS",
+      "category": "very short Malay complaint",
+      "characters": 14,
+      "gate": "complaint",
+      "gate_probability": 0.997166,
+      "labels": [
+        "value"
+      ],
+      "topic_probabilities": [
+        0.243732,
+        0.104763,
+        0.142079,
+        0.163339,
+        0.993597,
+        0.040183,
+        0.199787
+      ],
+      "review_hints": [
+        "value"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.8359,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "PUNCTUATION_ONLY",
+      "category": "non-empty punctuation input",
+      "characters": 11,
+      "gate": "no_complaint",
+      "gate_probability": 0.003322,
+      "labels": [],
+      "topic_probabilities": [
+        0.14239,
+        0.03057,
+        0.016381,
+        0.016942,
+        0.035258,
+        0.027681,
+        0.946382
+      ],
+      "review_hints": [],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.888,
+      "passed": true,
+      "deterministic": true
+    },
+    {
+      "case_id": "WHITESPACE_NORMALIZATION",
+      "category": "irregular whitespace",
+      "characters": 45,
+      "gate": "complaint",
+      "gate_probability": 0.998015,
+      "labels": [
+        "service",
+        "cleanliness"
+      ],
+      "topic_probabilities": [
+        0.060806,
+        0.932094,
+        0.244534,
+        0.964962,
+        0.061878,
+        0.064485,
+        0.056459
+      ],
+      "review_hints": [
+        "cleanliness"
+      ],
+      "positive_language_cues": false,
+      "finite": true,
+      "bounded": true,
+      "legal_labels": true,
+      "latency_seconds": 1.7689,
+      "passed": true,
+      "deterministic": true
+    }
+  ]
+}

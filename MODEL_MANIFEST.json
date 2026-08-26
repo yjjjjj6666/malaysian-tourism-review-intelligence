@@ -1,0 +1,50 @@
+{
+  "release_tag": "v2-models-2026-08",
+  "models": [
+    {
+      "name": "v2 topic classifier",
+      "release_asset": "my_tourxlm_r_ml_path_ab_native_malay_v2_seed42.zip",
+      "archive_sha256": "63EE10C41838574F4269CB63A61370224B540BFF9D20FA2D8A5C5ACB4EC88EC3",
+      "weight_path": "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42/model_state.pt",
+      "weight_sha256": "F3C3319FC87682B5B00E76C13D1056F55D488C585BD53CEE9003CF7B1D5379A7",
+      "archive_bytes": 1033821347,
+      "included_files": [
+        "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42/model_state.pt",
+        "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42/metrics.json",
+        "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42/native_malay_heldout_metrics.json",
+        "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42/tokenizer/tokenizer.json",
+        "models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42/tokenizer/tokenizer_config.json"
+      ]
+    },
+    {
+      "name": "v2 complaint gate",
+      "release_asset": "my_tourxlm_r_gate_path_ab_native_malay_v2_seed42.zip",
+      "archive_sha256": "0F14C07ADC3FAB3B50E6CB237AF08C9C804E510FC158CB60AC5035745E2A33EE",
+      "weight_path": "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42/model_state.pt",
+      "weight_sha256": "7B0980BFDD86BDFB917889EE10F6B72B784F187B8645B076E717756F901D2F14",
+      "archive_bytes": 1033804840,
+      "included_files": [
+        "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42/model_state.pt",
+        "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42/metrics.json",
+        "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42/native_malay_heldout_metrics.json",
+        "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42/tokenizer/tokenizer.json",
+        "models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42/tokenizer/tokenizer_config.json"
+      ]
+    },
+    {
+      "name": "grouped sentiment XLM-R",
+      "release_asset": "xlmr_sentiment_grouped_v1_seed42.zip",
+      "archive_sha256": "B5394B1803D5E2DC190BF3041007069A7DD4813F4A0E8A5591CF1EB6F695C2CD",
+      "weight_path": "models/xlmr_sentiment_grouped_v1_seed42/model.safetensors",
+      "weight_sha256": "98895C56C256A18B8875F984AFBC2E27BC1934BD9E37DBCA62DE34544B649E2B",
+      "archive_bytes": 849974673,
+      "included_files": [
+        "models/xlmr_sentiment_grouped_v1_seed42/model.safetensors",
+        "models/xlmr_sentiment_grouped_v1_seed42/config.json",
+        "models/xlmr_sentiment_grouped_v1_seed42/metrics.json",
+        "models/xlmr_sentiment_grouped_v1_seed42/tokenizer.json",
+        "models/xlmr_sentiment_grouped_v1_seed42/tokenizer_config.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "summary": {
+    "total": 44,
+    "passed": 44,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "check": "Application source",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "Backbone config",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r\\config.json"
+    },
+    {
+      "check": "v2 topic metrics",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42\\metrics.json"
+    },
+    {
+      "check": "v2 topic weights",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42\\model_state.pt"
+    },
+    {
+      "check": "v2 topic tokenizer",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_ml_path_ab_native_malay_v2_seed42\\seed_42\\tokenizer\\tokenizer.json"
+    },
+    {
+      "check": "v2 gate metrics",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42\\metrics.json"
+    },
+    {
+      "check": "v2 gate weights",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42\\model_state.pt"
+    },
+    {
+      "check": "v2 gate tokenizer",
+      "passed": true,
+      "detail": "models\\my_tourxlm_r_gate_path_ab_native_malay_v2_seed42\\seed_42\\tokenizer\\tokenizer.json"
+    },
+    {
+      "check": "SQLite database",
+      "passed": true,
+      "detail": "data\\db\\reviews.db"
+    },
+    {
+      "check": "Default v2 topic path",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "Default v2 gate path",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "Topic path override retained",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "Gate path override retained",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "v2 claim and checkpoint-only output",
+      "passed": true,
+      "detail": "app_upgrade.py"
+    },
+    {
+      "check": "Python compile",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "Application label set",
+      "passed": true,
+      "detail": "food;service;facility_condition;cleanliness;value;location_access;other"
+    },
+    {
+      "check": "Valid Chinese deployment cues",
+      "passed": true,
+      "detail": "UTF-8 Chinese cues found"
+    },
+    {
+      "check": "Valid Malay deployment cues",
+      "passed": true,
+      "detail": "Malay cues found"
+    },
+    {
+      "check": "UTF-8 multilingual case EN_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness;location_access"
+    },
+    {
+      "check": "UTF-8 multilingual case ZH_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness"
+    },
+    {
+      "check": "UTF-8 multilingual case MS_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness"
+    },
+    {
+      "check": "UTF-8 multilingual case EN_ZH_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness"
+    },
+    {
+      "check": "UTF-8 multilingual case EN_MS_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;location_access"
+    },
+    {
+      "check": "UTF-8 multilingual case ZH_MS_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness"
+    },
+    {
+      "check": "UTF-8 multilingual case EN_ZH_MS_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness"
+    },
+    {
+      "check": "UTF-8 multilingual case POS_EN_01",
+      "passed": true,
+      "detail": "gate=no_complaint; labels="
+    },
+    {
+      "check": "UTF-8 multilingual case POS_ZH_01",
+      "passed": true,
+      "detail": "gate=no_complaint; labels="
+    },
+    {
+      "check": "UTF-8 multilingual case POS_MS_01",
+      "passed": true,
+      "detail": "gate=no_complaint; labels="
+    },
+    {
+      "check": "UTF-8 multilingual case CONTRAST_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=food;service;location_access"
+    },
+    {
+      "check": "UTF-8 multilingual case RECOVERY_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=service;cleanliness"
+    },
+    {
+      "check": "UTF-8 multilingual case FACILITY_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=facility_condition"
+    },
+    {
+      "check": "UTF-8 multilingual case VALUE_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=value"
+    },
+    {
+      "check": "UTF-8 multilingual case OTHER_01",
+      "passed": true,
+      "detail": "gate=complaint; labels=other"
+    },
+    {
+      "check": "UTF-8 multilingual case POS_LOCATION_01",
+      "passed": true,
+      "detail": "gate=no_complaint; labels="
+    },
+    {
+      "check": "Database table: complaint_state_predictions",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "Database table: governance_signals",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "Database table: human_feedback",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "Database table: raw_reviews",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "Database table: theme_predictions",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "Database table: thesis_v2_deployment_status",
+      "passed": true,
+      "detail": "13 rows"
+    },
+    {
+      "check": "Database deployed topic path",
+      "passed": true,
+      "detail": "deployment=models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42; p2=models/my_tourxlm_r_ml_path_ab_native_malay_v2_seed42/seed_42"
+    },
+    {
+      "check": "Database deployed gate path",
+      "passed": true,
+      "detail": "deployment=models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42; p2=models/my_tourxlm_r_gate_path_ab_native_malay_v2_seed42/seed_42"
+    },
+    {
+      "check": "Human feedback insert/read/delete",
+      "passed": true,
+      "detail": "temporary row removed"
+    },
+    {
+      "check": "Streamlit default-path HTTP 200",
+      "passed": true,
+      "detail": "HTTP 200 on port 65365"
+    }
+  ],
+  "multilingual_cases": [
+    {
+      "case_id": "EN_01",
+      "language": "English",
+      "text": "The room smelled bad, the staff were slow, and parking was very hard.",
+      "expected_gate": "complaint",
+      "required_labels": "cleanliness;service;location_access",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997993,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness;location_access",
+      "deployed_labels": "service;cleanliness;location_access",
+      "review_hints": "service;cleanliness;location_access",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "ZH_01",
+      "language": "Chinese",
+      "text": "房间有异味，厕所不干净，员工服务很慢。",
+      "expected_gate": "complaint",
+      "required_labels": "cleanliness;service",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.99752,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness",
+      "deployed_labels": "service;cleanliness",
+      "review_hints": "service;cleanliness",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "MS_01",
+      "language": "Malay",
+      "text": "Bilik berbau, tandas tidak bersih, dan staf sangat lambat membantu.",
+      "expected_gate": "complaint",
+      "required_labels": "cleanliness;service",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997852,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness",
+      "deployed_labels": "service;cleanliness",
+      "review_hints": "service;cleanliness",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "EN_ZH_01",
+      "language": "English + Chinese",
+      "text": "The room was dirty，而且服务很慢，front desk did not explain anything.",
+      "expected_gate": "complaint",
+      "required_labels": "cleanliness;service",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.998082,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness",
+      "deployed_labels": "service;cleanliness",
+      "review_hints": "service;cleanliness",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "EN_MS_01",
+      "language": "English + Malay",
+      "text": "Parking was difficult and staf lambat membantu at the counter.",
+      "expected_gate": "complaint",
+      "required_labels": "location_access;service",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997374,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;location_access",
+      "deployed_labels": "service;location_access",
+      "review_hints": "service;location_access",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "ZH_MS_01",
+      "language": "Chinese + Malay",
+      "text": "厕所不干净，bilik berbau，而且 staf lambat membantu.",
+      "expected_gate": "complaint",
+      "required_labels": "cleanliness;service",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997265,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness",
+      "deployed_labels": "service;cleanliness",
+      "review_hints": "service;cleanliness",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "EN_ZH_MS_01",
+      "language": "English + Chinese + Malay",
+      "text": "The staff were slow，厕所不干净，dan bilik berbau.",
+      "expected_gate": "complaint",
+      "required_labels": "service;cleanliness",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997889,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness",
+      "deployed_labels": "service;cleanliness",
+      "review_hints": "service;cleanliness",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "POS_EN_01",
+      "language": "English positive",
+      "text": "The staff were friendly, the room was clean, and the location was convenient.",
+      "expected_gate": "no_complaint",
+      "required_labels": "",
+      "raw_gate": "no_complaint",
+      "deployed_gate": "no_complaint",
+      "gate_probability": 0.003469,
+      "gate_threshold": 0.625,
+      "raw_labels": "service",
+      "deployed_labels": "",
+      "review_hints": "",
+      "positive_language_cues": true,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "POS_ZH_01",
+      "language": "Chinese positive",
+      "text": "房间很干净，员工很友善，位置也很方便。",
+      "expected_gate": "no_complaint",
+      "required_labels": "",
+      "raw_gate": "no_complaint",
+      "deployed_gate": "no_complaint",
+      "gate_probability": 0.006827,
+      "gate_threshold": 0.625,
+      "raw_labels": "service",
+      "deployed_labels": "",
+      "review_hints": "",
+      "positive_language_cues": true,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "POS_MS_01",
+      "language": "Malay positive",
+      "text": "Bilik bersih, staf mesra, lokasi mudah, dan semuanya bagus.",
+      "expected_gate": "no_complaint",
+      "required_labels": "",
+      "raw_gate": "no_complaint",
+      "deployed_gate": "no_complaint",
+      "gate_probability": 0.005642,
+      "gate_threshold": 0.625,
+      "raw_labels": "service",
+      "deployed_labels": "",
+      "review_hints": "",
+      "positive_language_cues": true,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "CONTRAST_01",
+      "language": "Contrastive English",
+      "text": "The hotel looks nice, but the food was cold, the staff were slow, and parking was difficult.",
+      "expected_gate": "complaint",
+      "required_labels": "food;service;location_access",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.99797,
+      "gate_threshold": 0.625,
+      "raw_labels": "food;service;location_access",
+      "deployed_labels": "food;service;location_access",
+      "review_hints": "food;service;location_access",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "RECOVERY_01",
+      "language": "Complaint then recovery",
+      "text": "At first there was slow service and the toilet was dirty, but the manager apologized and cleaned it later.",
+      "expected_gate": "complaint",
+      "required_labels": "service;cleanliness",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997731,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;cleanliness",
+      "deployed_labels": "service;cleanliness",
+      "review_hints": "service;cleanliness",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "FACILITY_01",
+      "language": "English + Malay facility",
+      "text": "The aircond was not working and the lift rosak during our stay.",
+      "expected_gate": "complaint",
+      "required_labels": "facility_condition",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.993485,
+      "gate_threshold": 0.625,
+      "raw_labels": "facility_condition",
+      "deployed_labels": "facility_condition",
+      "review_hints": "facility_condition",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "VALUE_01",
+      "language": "English value",
+      "text": "The ticket was too expensive and not worth the price.",
+      "expected_gate": "complaint",
+      "required_labels": "value",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.997914,
+      "gate_threshold": 0.625,
+      "raw_labels": "value",
+      "deployed_labels": "value",
+      "review_hints": "value",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "OTHER_01",
+      "language": "English other",
+      "text": "Booking problem, refund pending, and the payment failed twice.",
+      "expected_gate": "complaint",
+      "required_labels": "other",
+      "raw_gate": "complaint",
+      "deployed_gate": "complaint",
+      "gate_probability": 0.995544,
+      "gate_threshold": 0.625,
+      "raw_labels": "other",
+      "deployed_labels": "other",
+      "review_hints": "other",
+      "positive_language_cues": false,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    },
+    {
+      "case_id": "POS_LOCATION_01",
+      "language": "Positive location mention",
+      "text": "Great location, easy parking, clean room, and very helpful staff.",
+      "expected_gate": "no_complaint",
+      "required_labels": "",
+      "raw_gate": "no_complaint",
+      "deployed_gate": "no_complaint",
+      "gate_probability": 0.002476,
+      "gate_threshold": 0.625,
+      "raw_labels": "service;location_access",
+      "deployed_labels": "",
+      "review_hints": "",
+      "positive_language_cues": true,
+      "output_legal": true,
+      "probability_legal": true,
+      "semantic_pass": true,
+      "passed": true
+    }
+  ]
+}

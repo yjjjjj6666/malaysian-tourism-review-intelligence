@@ -1,0 +1,8 @@
+﻿test_id,category,title,objective,input_summary,expected_result
+BB-01,black_box,Positive review sentiment,Check that a clearly positive English review is predicted as positive.,"Excellent service, very clean room, friendly staff, will come again.",Sentiment should be pos.
+BB-02,black_box,Code-mixed complaint sentiment,Check clause-level aggregation on long mixed Chinese-English-Malay complaint text.,Positive opening clause + dirty bathroom + mahu tukar hotel.,Sentiment should be neg after clause aggregation.
+BB-03,black_box,Complaint-state complaint case,Check that a direct hygiene complaint is classified as complaint.,The bathroom was dirty and I want to change hotel.,Complaint state should be complaint.
+BB-04,black_box,Complaint-state unresolved case,Check that refund/support/no-response text is classified as unresolved_or_escalated.,"Refund still pending, support gave no response, still waiting.",Complaint state should be unresolved_or_escalated.
+BB-05,black_box,Theme routing cleanliness,Check that a hygiene-focused complaint routes to the cleanliness broad theme.,"Dirty bathroom, kotor room, poor hygiene complaint.",Top theme should be Cleanliness / Environment / Facility problems.
+BB-06,black_box,Empty review robustness,Check that empty or whitespace-only input does not crash the clause sentiment layer.,Whitespace-only review text.,System should return a safe neutral fallback instead of raising an exception.
+BB-07,black_box,Emoji and noisy complaint robustness,Check that noisy emoji-heavy complaint text still returns a valid sentiment result.,Emoji-heavy short complaint with refund wording.,System should return a valid label and clause breakdown without crashing.

@@ -1,0 +1,87 @@
+{
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "per-run summary rows",
+      "passed": true,
+      "details": "observed=12, expected=12"
+    },
+    {
+      "name": "mbert five seeds",
+      "passed": true,
+      "details": "[13, 42, 77, 123, 3407]"
+    },
+    {
+      "name": "mbert seed 13 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.690040528326"
+    },
+    {
+      "name": "mbert seed 42 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.691102284302"
+    },
+    {
+      "name": "mbert seed 77 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.681108115400"
+    },
+    {
+      "name": "mbert seed 123 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.693178951984"
+    },
+    {
+      "name": "mbert seed 3407 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.664979630325"
+    },
+    {
+      "name": "xlmr five seeds",
+      "passed": true,
+      "details": "[13, 42, 77, 123, 3407]"
+    },
+    {
+      "name": "xlmr seed 13 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.695609868193"
+    },
+    {
+      "name": "xlmr seed 42 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.710497952170"
+    },
+    {
+      "name": "xlmr seed 77 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.700847730603"
+    },
+    {
+      "name": "xlmr seed 123 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.699220038645"
+    },
+    {
+      "name": "xlmr seed 3407 predictions",
+      "passed": true,
+      "details": "rows=2254, aligned=True, labels=True, macro_f1=0.703244266627"
+    },
+    {
+      "name": "mbert seed 42 local model smoke test",
+      "passed": true,
+      "details": "predicted=['neg', 'neg', 'pos', 'neg', 'neg', 'pos', 'pos', 'pos'], expected=['neg', 'neg', 'pos', 'neg', 'neg', 'pos', 'pos', 'pos']"
+    },
+    {
+      "name": "xlmr seed 42 local model smoke test",
+      "passed": true,
+      "details": "predicted=['neg', 'neg', 'pos', 'neg', 'neg', 'pos', 'pos', 'pos'], expected=['neg', 'neg', 'pos', 'neg', 'neg', 'pos', 'pos', 'pos']"
+    },
+    {
+      "name": "bootstrap direction and bounds",
+      "passed": true,
+      "details": "{\"comparison\": \"model_b minus model_a\", \"model_a_macro_f1\": 0.7104990218320583, \"model_b_macro_f1\": 0.6936309580038339, \"point_delta\": -0.016868063828224367, \"bootstrap_mean_delta\": -0.01747496888332936, \"ci_low\": -0.046897697103281503, \"ci_high\": 0.009545256281824588, \"fraction_positive\": 0.1095, \"n_resamples\": 2000, \"bootstrap_seed\": 20260624}"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "generated_for": "public GitHub software snapshot",
+  "release_fixture": true,
+  "contains_real_review_text": false,
+  "enriched_review_rows": 88,
+  "governance_signal_rows": 64,
+  "governance_theme_rows": 8,
+  "db_backend": "sqlite_metadata_fixture",
+  "db_path": "data/db/reviews.db",
+  "note": "Research metrics are stored separately; these rows are synthetic UI examples only."
+}

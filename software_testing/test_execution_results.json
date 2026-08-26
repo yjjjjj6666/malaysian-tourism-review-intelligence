@@ -1,0 +1,331 @@
+{
+  "generated_at": "2026-04-11T00:56:30.678823",
+  "project_root": "D:\\下载软件\\谷歌\\malaysia_tourism_demo",
+  "summary": {
+    "total": 40,
+    "passed": 40,
+    "failed": 0
+  },
+  "results": [
+    {
+      "test_id": "BB-01",
+      "category": "black_box",
+      "title": "Positive review sentiment",
+      "status": "PASS",
+      "duration_seconds": 8.299,
+      "details": "sentiment=pos probs=(0.0006,0.0014,0.998) model=D:\\下载软件\\谷歌\\malaysia_tourism_demo\\models\\mbert_main_v1"
+    },
+    {
+      "test_id": "BB-02",
+      "category": "black_box",
+      "title": "Code-mixed complaint sentiment",
+      "status": "PASS",
+      "duration_seconds": 0.738,
+      "details": "sentiment=neg clauses=5"
+    },
+    {
+      "test_id": "BB-03",
+      "category": "black_box",
+      "title": "Complaint-state complaint case",
+      "status": "PASS",
+      "duration_seconds": 0.037,
+      "details": "state=complaint complaint_score=0.72"
+    },
+    {
+      "test_id": "BB-04",
+      "category": "black_box",
+      "title": "Complaint-state unresolved case",
+      "status": "PASS",
+      "duration_seconds": 0.003,
+      "details": "state=unresolved_or_escalated unresolved_score=0.81 escalation_score=0.39"
+    },
+    {
+      "test_id": "BB-05",
+      "category": "black_box",
+      "title": "Theme routing cleanliness",
+      "status": "PASS",
+      "duration_seconds": 0.1,
+      "details": "theme=Cleanliness / Environment / Facility problems hybrid_score=0.7057"
+    },
+    {
+      "test_id": "BB-06",
+      "category": "black_box",
+      "title": "Empty review robustness",
+      "status": "PASS",
+      "duration_seconds": 0.002,
+      "details": "sentiment=neu source=fallback_empty_text"
+    },
+    {
+      "test_id": "BB-07",
+      "category": "black_box",
+      "title": "Emoji and noisy complaint robustness",
+      "status": "PASS",
+      "duration_seconds": 0.301,
+      "details": "sentiment=neg clauses=1"
+    },
+    {
+      "test_id": "WB-01",
+      "category": "white_box",
+      "title": "Clause splitter weighting",
+      "status": "PASS",
+      "duration_seconds": 0.0,
+      "details": "clauses=[('The room is good', 1.0), ('the bathroom is dirty', 1.8)]"
+    },
+    {
+      "test_id": "WB-02",
+      "category": "white_box",
+      "title": "Stable UID determinism",
+      "status": "PASS",
+      "duration_seconds": 0.0,
+      "details": "uid=9a2cc54a560a3765d62b6267f952b42018e00064"
+    },
+    {
+      "test_id": "WB-03",
+      "category": "white_box",
+      "title": "Input signature sensitivity",
+      "status": "PASS",
+      "duration_seconds": 0.0,
+      "details": "signature_1=f7352d659d93ff52f9e25ac8ee6a3051222eb874 signature_2=224f4303c8e63f31fa1f1b9ceb5baa6207744908"
+    },
+    {
+      "test_id": "WB-04",
+      "category": "white_box",
+      "title": "Time window filtering",
+      "status": "PASS",
+      "duration_seconds": 0.024,
+      "details": "remaining_dates=['2026-03-01', '2026-04-05']"
+    },
+    {
+      "test_id": "WB-05",
+      "category": "white_box",
+      "title": "Non-actionable theme exclusion",
+      "status": "PASS",
+      "duration_seconds": 0.027,
+      "details": "themes=['Cleanliness / Environment / Facility problems']"
+    },
+    {
+      "test_id": "WB-06",
+      "category": "white_box",
+      "title": "SQLite upsert and deletion",
+      "status": "PASS",
+      "duration_seconds": 0.936,
+      "details": "{'review_uid': 'uid-1', 'sentiment_label': 'neu', 'neg_prob': 0.2, 'neu_prob': 0.7, 'pos_prob': 0.1, 'prediction_source': 'updated', 'predicted_at': '2026-04-10 16:47:31'}"
+    },
+    {
+      "test_id": "IT-01",
+      "category": "integration",
+      "title": "Production database availability",
+      "status": "PASS",
+      "duration_seconds": 0.026,
+      "details": "db_backend=sqlite db_target=D:\\下载软件\\谷歌\\malaysia_tourism_demo\\data\\db\\reviews.db core_tables_ok=['raw_reviews', 'processed_reviews', 'sentiment_predictions', 'theme_predictions', 'complaint_state_predictions']"
+    },
+    {
+      "test_id": "IT-02",
+      "category": "integration",
+      "title": "Dashboard source coverage",
+      "status": "PASS",
+      "duration_seconds": 1.284,
+      "details": "platform_counts={'google_play': 16327, 'tripadvisor': 4994, 'google_reviews': 211}"
+    },
+    {
+      "test_id": "IT-03",
+      "category": "integration",
+      "title": "Streamlit smoke test",
+      "status": "PASS",
+      "duration_seconds": 6.183,
+      "details": "streamlit_ok http://127.0.0.1:58312 startup_seconds=6.125"
+    },
+    {
+      "test_id": "IT-04",
+      "category": "integration",
+      "title": "End-to-end export and database consistency",
+      "status": "PASS",
+      "duration_seconds": 3.767,
+      "details": "dashboard_rows=21532 table_counts={'raw_reviews': 21532, 'processed_reviews': 21532, 'sentiment_predictions': 21532, 'theme_predictions': 21532, 'complaint_state_predictions': 21532}"
+    },
+    {
+      "test_id": "RG-01",
+      "category": "regression",
+      "title": "Complaint-state evaluation threshold",
+      "status": "PASS",
+      "duration_seconds": 0.005,
+      "details": "accuracy=0.9222 macro_f1=0.9211"
+    },
+    {
+      "test_id": "RG-02",
+      "category": "regression",
+      "title": "Actionable theme outputs stay clean",
+      "status": "PASS",
+      "duration_seconds": 0.037,
+      "details": "checked={'upgrade_theme_recent_summary.csv': 8, 'upgrade_governance_theme_summary.csv': 8}"
+    },
+    {
+      "test_id": "RG-03",
+      "category": "regression",
+      "title": "Page manifest coverage",
+      "status": "PASS",
+      "duration_seconds": 0.028,
+      "details": "pages=['Home / Research Overview', 'Place Intelligence', 'Review Intelligence Lab', 'Governance & Action Center']"
+    },
+    {
+      "test_id": "RG-04",
+      "category": "regression",
+      "title": "Place-based platform support",
+      "status": "PASS",
+      "duration_seconds": 1.107,
+      "details": "place_platform_counts={'tripadvisor': 4994, 'google_reviews': 211}"
+    },
+    {
+      "test_id": "RG-05",
+      "category": "regression",
+      "title": "Chinese/Malay source assets exist",
+      "status": "PASS",
+      "duration_seconds": 0.105,
+      "details": "source_catalog_ok targets=15"
+    },
+    {
+      "test_id": "RG-06",
+      "category": "regression",
+      "title": "Theme-routing review pack exists",
+      "status": "PASS",
+      "duration_seconds": 0.098,
+      "details": "sample_rows=48 unique_themes=8"
+    },
+    {
+      "test_id": "DQ-01",
+      "category": "data_quality",
+      "title": "Dashboard row consistency",
+      "status": "PASS",
+      "duration_seconds": 2.88,
+      "details": "rows=21532"
+    },
+    {
+      "test_id": "DQ-02",
+      "category": "data_quality",
+      "title": "Required column presence",
+      "status": "PASS",
+      "duration_seconds": 1.673,
+      "details": "required_columns_present=['date', 'final_lang', 'label', 'platform', 'rating', 'text']"
+    },
+    {
+      "test_id": "DQ-03",
+      "category": "data_quality",
+      "title": "Date parse integrity",
+      "status": "PASS",
+      "duration_seconds": 1.549,
+      "details": "date_parse_rate=1.0"
+    },
+    {
+      "test_id": "DQ-04",
+      "category": "data_quality",
+      "title": "Language coverage",
+      "status": "PASS",
+      "duration_seconds": 1.017,
+      "details": "language_counts={'en': 16769, 'zh': 2430, 'ms': 1305, 'mixed': 936, 'unk': 92}"
+    },
+    {
+      "test_id": "DQ-05",
+      "category": "data_quality",
+      "title": "Platform coverage",
+      "status": "PASS",
+      "duration_seconds": 0.939,
+      "details": "platform_counts={'google_play': 16327, 'tripadvisor': 4994, 'google_reviews': 211}"
+    },
+    {
+      "test_id": "DQ-06",
+      "category": "data_quality",
+      "title": "Google Play source diversity",
+      "status": "PASS",
+      "duration_seconds": 1.493,
+      "details": "google_play_item_counts={'com.agoda.mobile.consumer': 9783, 'com.airasia.mobile': 1944, 'ctrip.english': 1924, 'in.redbus.android': 1130, 'com.traveloka.android': 410, 'com.atnetwork.airpazdev': 240, 'com.klook': 237, 'easiphone.easibookbustickets': 227, 'ctrip.android.view': 143, 'aero.sita.lab.resmobileweb.android.mh': 121, 'net.skyscanner.android.main': 118, 'com.tiket.gits': 22, 'mpay.apps.kits.superapp': 16, 'com.goquo.ig.app': 12}"
+    },
+    {
+      "test_id": "PF-01",
+      "category": "performance",
+      "title": "Warm clause sentiment latency",
+      "status": "PASS",
+      "duration_seconds": 1.023,
+      "details": "latency_seconds=0.504 sentiment=neg"
+    },
+    {
+      "test_id": "PF-02",
+      "category": "performance",
+      "title": "Theme router build latency",
+      "status": "PASS",
+      "duration_seconds": 3.92,
+      "details": "latency_seconds=3.909"
+    },
+    {
+      "test_id": "PF-03",
+      "category": "performance",
+      "title": "Production database read latency",
+      "status": "PASS",
+      "duration_seconds": 0.123,
+      "details": "backend=sqlite latency_seconds=0.118 rows=5000"
+    },
+    {
+      "test_id": "PF-04",
+      "category": "performance",
+      "title": "Streamlit startup latency",
+      "status": "PASS",
+      "duration_seconds": 3.512,
+      "details": "startup_seconds=3.491"
+    },
+    {
+      "test_id": "CP-01",
+      "category": "compatibility",
+      "title": "Core Python compile check",
+      "status": "PASS",
+      "duration_seconds": 0.418,
+      "details": "compiled_files=9"
+    },
+    {
+      "test_id": "CP-02",
+      "category": "compatibility",
+      "title": "Environment template presence",
+      "status": "PASS",
+      "duration_seconds": 0.032,
+      "details": "env_example_keys_ok"
+    },
+    {
+      "test_id": "CP-03",
+      "category": "compatibility",
+      "title": "No hardcoded DataForSEO secret in repo files",
+      "status": "PASS",
+      "duration_seconds": 506.215,
+      "details": "no_hardcoded_dataforseo_assignments_found"
+    },
+    {
+      "test_id": "CP-04",
+      "category": "compatibility",
+      "title": "Operational refresh runner presence",
+      "status": "PASS",
+      "duration_seconds": 0.02,
+      "details": "operational_refresh_runner_ok"
+    },
+    {
+      "test_id": "SM-01",
+      "category": "supervised_models",
+      "title": "Complaint-state supervised artifact quality",
+      "status": "PASS",
+      "duration_seconds": 1.109,
+      "details": "accuracy=0.6944444444444444 macro_f1=0.6948498555579431"
+    },
+    {
+      "test_id": "SM-02",
+      "category": "supervised_models",
+      "title": "Theme-routing supervised artifact quality",
+      "status": "PASS",
+      "duration_seconds": 0.405,
+      "details": "accuracy=0.7005649717514124 macro_f1=0.6868800306753764"
+    },
+    {
+      "test_id": "SM-03",
+      "category": "supervised_models",
+      "title": "Supervised inference sanity check",
+      "status": "PASS",
+      "duration_seconds": 0.533,
+      "details": "complaint_state=unresolved_or_escalated theme=Cleanliness / Environment / Facility problems"
+    }
+  ]
+}

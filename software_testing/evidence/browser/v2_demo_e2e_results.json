@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "total": 35,
+    "passed": 35,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "check": "Home shows five-seed main result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Home shows deployed seed-42 result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Home shows 44/44 integration status",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Home states that lexical cues do not override v2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Home exposes deployed weight fingerprints",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Desktop home has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "{\"viewport\":1440,\"document\":1440,\"body\":1440}"
+    },
+    {
+      "check": "Place page renders KPI metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Place page renders both charts",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "check": "Download selected place escalations as CSV download",
+      "passed": true,
+      "detail": "5051 bytes"
+    },
+    {
+      "check": "Place CSV has a header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Desktop place page has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "{\"viewport\":1440,\"document\":1440,\"body\":1440}"
+    },
+    {
+      "check": "Selecting a language example automatically loads its review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Run Analysis is enabled after example selection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Manual language-selection flow renders analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Complaint example uses the v2 complaint gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Trilingual complaint exposes its two model-selected topics",
+      "passed": true,
+      "detail": "service;cleanliness"
+    },
+    {
+      "check": "Download analysis as JSON download",
+      "passed": true,
+      "detail": "1853 bytes"
+    },
+    {
+      "check": "Download summary as CSV download",
+      "passed": true,
+      "detail": "356 bytes"
+    },
+    {
+      "check": "JSON export names the complete v2 pipeline",
+      "passed": true,
+      "detail": "complete v2 gate + v2 topic pipeline"
+    },
+    {
+      "check": "JSON export keeps two threshold-selected topics",
+      "passed": true,
+      "detail": "[\"service\",\"cleanliness\"]"
+    },
+    {
+      "check": "CSV export keeps the input review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reasoning tab exposes human-review support",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Review governance tab exposes recommended action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Human-review tab exposes correction controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Desktop review pipeline has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "{\"viewport\":1440,\"document\":1440,\"body\":1440}"
+    },
+    {
+      "check": "Positive review gate output is no complaint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Positive review has no operational complaint topics",
+      "passed": true,
+      "detail": "0 selected"
+    },
+    {
+      "check": "Governance priority chart renders",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "check": "Download governance summary as CSV download",
+      "passed": true,
+      "detail": "2952 bytes"
+    },
+    {
+      "check": "Download governance package as JSON download",
+      "passed": true,
+      "detail": "6949 bytes"
+    },
+    {
+      "check": "Governance CSV is non-empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Governance JSON includes theme evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Desktop governance page has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "{\"viewport\":1440,\"document\":1440,\"body\":1440}"
+    },
+    {
+      "check": "Mobile home has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "{\"viewport\":430,\"document\":430,\"body\":430}"
+    },
+    {
+      "check": "Mobile review pipeline has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "{\"viewport\":430,\"document\":430,\"body\":430}"
+    }
+  ],
+  "artifacts": {
+    "01_home_evidence.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/01_home_evidence.png",
+    "02_place_intelligence.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/02_place_intelligence.png",
+    "03_review_prediction.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/03_review_prediction.png",
+    "04_two_stage_pipeline.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/04_two_stage_pipeline.png",
+    "05_positive_no_complaint.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/05_positive_no_complaint.png",
+    "06_governance_action_center.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/06_governance_action_center.png",
+    "07_mobile_home.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/07_mobile_home.png",
+    "08_mobile_pipeline.png": "software_testing/v2_demo_e2e_20260809_final/screenshots/08_mobile_pipeline.png"
+  }
+}

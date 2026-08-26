@@ -1,0 +1,73 @@
+{
+  "review_text": "The staff were slow，厕所不干净，dan bilik berbau.",
+  "model_pipeline": "complete v2 gate + v2 topic pipeline",
+  "sentiment": {
+    "label": "neg",
+    "negative_probability": 0.9852,
+    "neutral_probability": 0.0095,
+    "positive_probability": 0.0053
+  },
+  "complaint_gate": {
+    "decision": "complaint",
+    "complaint_probability": 0.9979,
+    "threshold": 0.625
+  },
+  "multi_label_topics": [
+    "service",
+    "cleanliness"
+  ],
+  "topic_scores": [
+    {
+      "complaint_topic": "service",
+      "probability": 0.9438,
+      "threshold": 0.6,
+      "selected": true
+    },
+    {
+      "complaint_topic": "cleanliness",
+      "probability": 0.8965,
+      "threshold": 0.8,
+      "selected": true
+    },
+    {
+      "complaint_topic": "facility_condition",
+      "probability": 0.4321,
+      "threshold": 0.85,
+      "selected": false
+    },
+    {
+      "complaint_topic": "other",
+      "probability": 0.0609,
+      "threshold": 0.45,
+      "selected": false
+    },
+    {
+      "complaint_topic": "food",
+      "probability": 0.0537,
+      "threshold": 0.8,
+      "selected": false
+    },
+    {
+      "complaint_topic": "location_access",
+      "probability": 0.0453,
+      "threshold": 0.85,
+      "selected": false
+    },
+    {
+      "complaint_topic": "value",
+      "probability": 0.0353,
+      "threshold": 0.75,
+      "selected": false
+    }
+  ],
+  "broad_theme": "Service quality / Staff attitude problems",
+  "primary_emotion": "complaint",
+  "reliability": "Moderate",
+  "governance": {
+    "stakeholder": "Frontline operations / service manager / training lead",
+    "priority_level": "Medium",
+    "priority_score": 3.26,
+    "recommended_action": "Launch coaching for frontline staff and track repeat complaints by property.",
+    "reasoning_snippet": "complaint, trend rising, emotion complaint"
+  }
+}

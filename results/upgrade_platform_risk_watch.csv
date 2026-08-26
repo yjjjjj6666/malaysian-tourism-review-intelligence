@@ -1,0 +1,4 @@
+platform,total_reviews,complaint_ratio,unresolved_ratio,avg_rating,platform_risk_score
+google_play,29,0.7241,0.0,2.448,1.272
+google_reviews,29,0.7241,0.7241,2.483,3.155
+tripadvisor,30,0.7333,0.0,2.433,1.287

@@ -1,0 +1,5 @@
+﻿test_id,category,title,objective,input_summary,expected_result
+PF-01,performance,Warm clause sentiment latency,Measure the latency of one warm clause-level sentiment inference.,One code-mixed review after model load,Warm inference should finish within 10 seconds.
+PF-02,performance,Theme router build latency,Measure the latency of building the lightweight semantic theme router.,Historical negative theme examples,Theme router build should finish within 30 seconds.
+PF-03,performance,Production database read latency,Measure the latency of loading a key production table from the active database backend.,raw_reviews from configured DB target,Table read should finish within 5 seconds.
+PF-04,performance,Streamlit startup latency,Measure time-to-HTTP-200 for the upgraded app in headless mode.,app_upgrade.py via streamlit run,Startup should succeed within 60 seconds.

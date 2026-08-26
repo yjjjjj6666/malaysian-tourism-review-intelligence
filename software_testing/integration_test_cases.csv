@@ -1,0 +1,5 @@
+﻿test_id,category,title,objective,input_summary,expected_result
+IT-01,integration,Production database availability,Verify the configured production database exists and key tables contain data.,Configured DB target,Database should exist and core tables should be non-empty.
+IT-02,integration,Dashboard source coverage,Verify the processed dashboard dataset contains the three active platform sources.,dashboard_dataset.csv platform distribution,"tripadvisor, google_play, and google_reviews should all be present."
+IT-03,integration,Streamlit smoke test,Verify the upgraded app starts and responds with HTTP 200 in headless mode.,app_upgrade.py via streamlit run,Local smoke test should return HTTP 200.
+IT-04,integration,End-to-end export and database consistency,"Verify dashboard rows, enriched export rows, and database core table counts stay aligned in the frozen package.",dashboard_dataset.csv + upgrade_app_reviews_enriched.csv + SQLite tables,Core export and database row counts should stay aligned with the dashboard snapshot.
