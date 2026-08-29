@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total": 25,
-    "passed": 25,
+    "total": 27,
+    "passed": 27,
     "failed": 0,
     "all_passed": true,
     "models_required": false
@@ -68,9 +68,19 @@
       "detail": "docs/thesis/YANG_JIONG_COMPLETE_P2_FOR_SUPERVISOR_REVIEW_2026-08-09.docx"
     },
     {
-      "check": "required: docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-17.pptx",
+      "check": "required: docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-29.pptx",
       "passed": true,
-      "detail": "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-17.pptx"
+      "detail": "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-29.pptx"
+    },
+    {
+      "check": "required: docs/defense/YANG_JIONG_P2_FINAL_10_TO_15_MIN_SCRIPT_AND_DEMO_2026-08-29.docx",
+      "passed": true,
+      "detail": "docs/defense/YANG_JIONG_P2_FINAL_10_TO_15_MIN_SCRIPT_AND_DEMO_2026-08-29.docx"
+    },
+    {
+      "check": "required: docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_QA_BANK_2026-08-09.docx",
+      "passed": true,
+      "detail": "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_QA_BANK_2026-08-09.docx"
     },
     {
       "check": "no regular Git file reaches 100 MiB",
