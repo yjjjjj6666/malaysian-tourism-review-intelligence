@@ -33,7 +33,9 @@ REQUIRED = [
     "models/my_tourxlm_r/config.json",
     "software_testing/run_v2_final_integration_tests.py",
     "docs/thesis/YANG_JIONG_COMPLETE_P2_FOR_SUPERVISOR_REVIEW_2026-08-09.docx",
-    "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-17.pptx",
+    "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-29.pptx",
+    "docs/defense/YANG_JIONG_P2_FINAL_10_TO_15_MIN_SCRIPT_AND_DEMO_2026-08-29.docx",
+    "docs/defense/YANG_JIONG_P2_FINAL_DEFENSE_QA_BANK_2026-08-09.docx",
 ]
 
 

@@ -64,6 +64,11 @@ Topic labels are produced from checkpoint probabilities and validation-selected 
 | `docs/defense/` | Synchronized defense deck, script, and Q&A bank |
 | `MODEL_MANIFEST.json` | Release asset names, required paths, and SHA-256 hashes |
 
+Current defense materials are
+`YANG_JIONG_P2_FINAL_DEFENSE_PRESENTATION_2026-08-29.pptx`,
+`YANG_JIONG_P2_FINAL_10_TO_15_MIN_SCRIPT_AND_DEMO_2026-08-29.docx`, and
+`YANG_JIONG_P2_FINAL_DEFENSE_QA_BANK_2026-08-09.docx`.
+
 ## Quick start
 
 The verified local environment uses Python 3.13. Create an isolated environment and install the pinned CPU stack:
